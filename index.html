@@ -1,0 +1,3841 @@
+<!DOCTYPE html>
+<html><head>
+<script src="js/price-control.js"></script>
+<script defer="" src="js/media-warmup.js"></script>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>Kohinoor Advanced Plus</title>
+<link href="./Kohinoor Advanced Plus - 1999_-_files/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+<link as="image" fetchpriority="high" href="images/ramdev1.webp" rel="preload"/>
+<style id="hf-clean-final-css">
+/* =========================================================
+   HORSE FIRE — CLEAN FINAL STYLESHEET
+   Obsolete intermediate override layers removed.
+   Final theme is loaded in HEAD to prevent old-theme flash.
+   ========================================================= */
+
+
+/* ===== CORE STRUCTURE / COMPONENTS ===== */
+/* ===== BASE RESET ===== */
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:linear-gradient(145deg,#fff8e8 0%,#f3f8ed 42%,#fff4df 72%,#edf7ef 100%);padding-bottom:90px;overflow-x:hidden;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+img{max-width:100%;height:auto}
+
+/* ===== BTN ===== */
+.btn{display:block;max-width:300px;margin:10px auto 20px;padding:15px 20px;text-align:center;font-weight:700;font-size:20px;line-height:1.2;color:#fff!important;text-decoration:none;background:#ba0009;border-radius:50px;transition:.5s}
+
+
+.offer-strip{
+
+background:linear-gradient(135deg,#ff3b30,#ff9800);
+
+color:#fff;
+
+text-align:center;
+
+padding:16px 20px;
+
+border-radius:18px;
+
+font-size:28px;
+
+font-weight:800;
+
+line-height:1.5;
+
+margin:20px 0;
+
+box-shadow:0 10px 30px rgba(255,87,34,.35);
+
+animation:offerBlink 1.5s infinite;
+
+border:3px solid #ffd54f;
+
+}
+
+.offer-strip span{
+
+display:block;
+
+font-size:22px;
+
+font-weight:700;
+
+margin-top:6px;
+
+}
+
+@keyframes offerBlink{
+
+0%{
+
+transform:scale(1);
+
+box-shadow:0 0 0 rgba(255,87,34,.4);
+
+}
+
+50%{
+
+transform:scale(1.02);
+
+box-shadow:0 0 30px rgba(255,87,34,.75);
+
+}
+
+100%{
+
+transform:scale(1);
+
+box-shadow:0 0 0 rgba(255,87,34,.4);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.offer-strip{
+
+font-size:21px;
+
+padding:14px;
+
+border-radius:14px;
+
+}
+
+.offer-strip span{
+
+font-size:17px;
+
+}
+
+}
+
+
+.premium-box{
+
+background:#fff;
+
+border:2px solid #e8e8e8;
+
+border-radius:24px;
+
+padding:25px;
+
+margin:35px auto;
+
+box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+transition:border-color .18s ease;
+
+overflow:hidden;
+
+}
+
+.premium-box:hover{transform:none;box-shadow:0 14px 30px rgba(0,0,0,.10);border-color:#18a34a}
+
+.premium-title{
+
+font-size:30px;
+
+font-weight:800;
+
+line-height:1.5;
+
+text-align:center;
+
+margin-bottom:20px;
+
+color:#222;
+
+}
+
+.premium-img{
+
+width:100%;
+
+display:block;
+
+margin:auto;
+
+border-radius:18px;
+
+box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+}
+
+.premium-text{
+
+margin-top:22px;
+
+font-size:19px;
+
+line-height:1.9;
+
+color:#444;
+
+}
+
+@media(max-width:768px){
+
+.premium-box{
+
+padding:18px;
+
+border-radius:18px;
+
+}
+
+.premium-title{
+
+font-size:24px;
+
+}
+
+.premium-text{
+
+font-size:17px;
+
+}
+
+}
+
+
+
+/* ===== Product benifit coloum css with image  ===== */
+
+
+.result-section{
+padding:40px 15px;
+background:#fff8f2;
+}
+
+.result-card{
+max-width:1050px;
+margin:auto;
+display:grid;
+grid-template-columns:340px 1fr;
+gap:30px;
+align-items:center;
+background:#fff;
+border-radius:22px;
+padding:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.result-image img{
+width:100%;
+border-radius:18px;
+display:block;
+}
+
+.tag{
+display:inline-block;
+background:#e8fff1;
+color:#118847;
+padding:8px 18px;
+border-radius:30px;
+font-weight:700;
+margin-bottom:15px;
+}
+
+.result-content h2{
+font-size:34px;
+font-weight:800;
+line-height:1.3;
+margin-bottom:15px;
+color:#222;
+}
+
+.result-content h2 span{
+color:#d84d1f;
+}
+
+.intro{
+font-size:17px;
+line-height:1.8;
+color:#555;
+margin-bottom:20px;
+}
+
+.benefits{
+list-style:none;
+padding:0;
+margin:0;
+}
+
+.benefits li{
+background:#f7fff8;
+margin-bottom:12px;
+padding:14px 16px;
+border-left:5px solid #19a64a;
+border-radius:10px;
+font-size:16px;
+font-weight:600;
+color:#333;
+}
+
+@media(max-width:768px){
+
+.result-card{
+grid-template-columns:1fr;
+padding:18px;
+gap:18px;
+}
+
+.result-content h2{
+font-size:25px;
+text-align:center;
+}
+
+.tag{
+display:block;
+width:max-content;
+margin:0 auto 15px;
+}
+
+.intro{
+font-size:17px;
+text-align:center;
+}
+
+.benefits li{
+font-size:16px;
+padding:12px;
+}
+
+}
+
+
+/* ===== SALE ALERT ===== */
+.sale-alert{
+position: fixed;
+top: 8px;
+right: -350px;
+background: #d9eaff;
+color: #000;
+padding: 10px;
+font-size: 16px;
+font-weight: bold;
+border-radius: 12px;
+border: 2px solid #000;
+box-shadow: 0 4px 8px rgba(0,0,0,.2);
+z-index: 99999;
+width: 270px;
+max-height: 120px;
+overflow-y: auto;
+display: none;
+flex-direction: row;
+align-items: center;
+justify-content: flex-start;
+transition: right 1s ease, opacity 1s ease;
+opacity: 0;
+}
+
+.sale-alert.show{
+right: 8px;
+opacity: 1;
+}
+
+.sale-alert img{
+width:36px;
+height:36px;
+margin-right:8px;
+border-radius:50%;
+border:2px solid #fff;
+flex-shrink:0;
+}
+
+.sale-alert .alert-text{
+display:inline-block;
+font-size:15px;
+}
+
+
+/* ===== STICKY BOX ===== */
+.sticky-offer-box{position:fixed;bottom:10px;left:8px;right:8px;z-index:9999;background:#d90000;color:#fff;border-radius:14px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;animation:blinkBox 1s infinite;box-shadow:0 0 10px rgba(255,0,0,.8)}
+@keyframes blinkBox{0%{box-shadow:0 0 10px rgba(255,0,0,.6)}50%{box-shadow:0 0 22px rgba(255,0,0,1)}100%{box-shadow:0 0 10px rgba(255,0,0,.6)}}
+.offer-left{display:flex;flex-direction:column;font-size:13px;font-weight:bold}
+.offer-price{font-size:15px;color:#fff700}
+.timer{font-size:13px}
+.order-btn{background:#fff700;color:#000;font-weight:bold;padding:10px 18px;border-radius:10px;text-decoration:none;white-space:nowrap;font-size:14px}
+.hide-sticky{display:none!important}
+
+
+
+/* ===== NEWS NAVBAR ===== */
+.news-navbar{position:static;top:0;z-index:10000;background:#1a0000;box-shadow:0 3px 15px rgba(0,0,0,.7)}
+.navbar-top{display:flex;align-items:center;padding:5px 10px;background:linear-gradient(90deg,#7a0000 0%,#cc0000 50%,#7a0000 100%);gap:8px;height:52px}
+.channel-logo-box{width:40px;height:40px;background:#FFD700;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:900;color:#7a0000;text-align:center;line-height:1.15;border:2px solid #fff;flex-shrink:0}
+.channel-name-main{font-size:14px;font-weight:900;color:#FFD700;letter-spacing:1px;line-height:1;font-family:'Arial Black',sans-serif}
+.channel-name-sub{font-size:8px;color:rgba(255,255,255,.85);font-weight:600}
+.live-badge{display:flex;align-items:center;gap:4px;background:#ff0000;padding:4px 8px;border-radius:4px;margin-left:auto;animation:pulseLive 1.5s ease-in-out infinite;flex-shrink:0}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#fff;animation:blinkDot .8s step-end infinite}
+@keyframes blinkDot{0%,100%{opacity:1}50%{opacity:0}}
+@keyframes pulseLive{0%,100%{box-shadow:0 0 6px rgba(255,0,0,.6)}50%{box-shadow:0 0 14px rgba(255,0,0,1)}}
+.live-text{font-size:11px;font-weight:900;color:#fff;letter-spacing:2px}
+.nav-clock{font-size:10px;color:rgba(255,255,255,.85);font-weight:700;margin-left:6px;flex-shrink:0}
+.breaking-strip{display:flex;align-items:stretch;background:#0d0000;height:28px;overflow:hidden;border-top:1px solid rgba(255,215,0,.25)}
+.breaking-label{display:flex;align-items:center;padding:0 10px;background:#FFD700;color:#7a0000;font-size:10px;font-weight:900;white-space:nowrap;flex-shrink:0;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,0 100%);padding-right:18px}
+.ticker-wrapper{flex:1;overflow:hidden;display:flex;align-items:center}
+.ticker-track{display:inline-flex;white-space:nowrap;animation:scrollTicker 42s linear infinite;will-change:transform}
+.ticker-track:hover{animation-play-state:paused}
+@keyframes scrollTicker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ticker-item{color:#fff;font-size:11px;font-weight:700;padding:0 18px;display:flex;align-items:center;gap:5px}
+.ticker-item::before{content:'▶';color:#FFD700;font-size:7px;flex-shrink:0}
+.ticker-sep{color:#FFD700;font-size:12px;padding:0 2px}
+
+/* ===== HERO VIDEO ===== */
+.hero-video-section{background:linear-gradient(160deg,#0a0000,#2a0000)}
+.hero-video-label{background:linear-gradient(90deg,#cc0000,#ff4500);color:#fff;text-align:center;padding:7px 16px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:8px}
+.hero-video-label::before,.hero-video-label::after{content:'★';color:#FFD700;font-size:10px}
+.hero-video-wrap{position:relative;width:100%;background:#000;max-width:800px;margin:0 auto}
+.hero-video-wrap video{width:100%;height:auto;display:block;max-height:380px;object-fit:cover}
+.hero-video-bottom{background:rgba(0,0,0,.8);text-align:center;padding:6px;font-size:11px;color:rgba(255,255,255,.7);font-style:italic}
+.hero-video-bottom span{color:#FFD700;font-weight:700}
+.vsound-btn{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(186,0,9,.92);color:#fff;border:2px solid #FFD700;border-radius:30px;padding:8px 20px;font-size:13px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.5);transition:background .2s;animation:none;z-index:10}
+.vsound-btn.unmuted{background:rgba(0,0,0,.75);border-color:#fff;animation:none}
+
+/* ===== REVIEW VIDEO CARDS ===== */
+.review-video-card{border:2px solid #ffcccc;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(186,0,9,.1);margin:20px 0;background:#fff}
+.rvc-header{background:linear-gradient(90deg,#ba0009,#ff3300);color:#fff;padding:9px 12px;display:flex;align-items:center;gap:8px}
+.rvc-avatar{width:36px;height:36px;border-radius:50%;overflow:hidden;flex-shrink:0;border:2px solid rgba(255,255,255,.6)}
+.rvc-avatar img{width:100%;height:100%;object-fit:cover}
+.rvc-name{font-size:17px;font-weight:800;line-height:1.2}
+.rvc-sub{font-size:14px;opacity:.85}
+.rvc-verified{margin-left:auto;background:#FFD700;color:#7a0000;font-size:14px;font-weight:800;padding:3px 8px;border-radius:20px;white-space:nowrap}
+.rvc-video-wrap{position:relative;width:100%;background:#000}
+.rvc-video-wrap video{width:100%;height:auto;display:block;max-height:280px;object-fit:cover}
+.rvc-body{padding:12px 14px}
+.rvc-stars{color:#ff9900;font-size:17px;margin-bottom:5px}
+.rvc-body p{font-size:14px;line-height:1.7;color:#333;margin-bottom:7px}
+.rvc-tags{display:flex;gap:7px;flex-wrap:wrap}
+.rvc-tag{background:#fff0f0;border:1px solid #ffcccc;color:#ba0009;font-size:15px;font-weight:700;padding:3px 10px;border-radius:20px}
+
+/* ===== RESULT BARS ===== */
+.result-proof-box{background:linear-gradient(135deg,#1a0000,#2a0000);color:#fff;padding:14px 16px;border-radius:10px;margin:14px 0;border:1px solid rgba(255,215,0,.3)}
+.result-proof-box h3{color:#FFD700;font-size:17px;margin-bottom:10px}
+.rbar-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.rbar-label{font-size:15px;color:rgba(255,255,255,.8);width:140px;flex-shrink:0}
+.rbar-track{flex:1;height:8px;background:rgba(255,255,255,.15);border-radius:99px;overflow:hidden}
+.rbar-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#ff4500,#FFD700)}
+.rbar-pct{font-size:15px;color:#FFD700;font-weight:800;width:30px;text-align:right}
+
+
+/* ===== ORDER FORM ===== */
+.order-wrapper{max-width:440px;margin:0 auto;padding:0 10px 24px}
+.form-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.12);border:2px solid #dc2626}
+.fc-header{background:linear-gradient(135deg,#b91c1c,#dc2626);padding:12px 16px;text-align:center;color:#fff}
+.fc-header h2{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:20px;font-weight:800;line-height:1.3}
+.countdown-section{background:#1c1917;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cd-left{display:flex;flex-direction:row;align-items:center;gap:8px;flex-shrink:0;min-width:0}
+.cd-product-img{width:92px;height:92px;border-radius:10px;object-fit:cover;border:2px solid #374151;flex-shrink:0}
+.cd-info-box{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.cd-prod-name{font-size:12px;color:#f5f5f4;font-weight:800;text-align:left;line-height:1.25}
+.cd-rating{display:flex;align-items:center;gap:3px}
+.cd-stars{color:#fbbf24;font-size:12px;letter-spacing:1px}
+.cd-rating-num{font-size:10px;color:#d6d3d1;font-weight:700}
+.cd-oil-badge{background:#fbbf24;color:#7c2d12;font-size:10px;font-weight:800;padding:2px 7px;border-radius:99px;white-space:nowrap;width:fit-content}
+.cd-right{display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex-shrink:0}
+.cd-label{font-size:12px;color:#d6d3d1;font-weight:700;white-space:normal;text-align:right;line-height:1.35;max-width:104px}
+.cd-blocks{display:flex;align-items:center;gap:5px}
+.cd-unit{display:flex;flex-direction:column;align-items:center;gap:2px}
+.cd-box{background:linear-gradient(180deg,#dc2626,#991b1b);color:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:22px;font-weight:800;width:46px;height:46px;border-radius:9px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(220,38,38,.5);position:relative;overflow:hidden}
+.cd-box::after{content:'';position:absolute;top:0;left:0;right:0;height:50%;background:rgba(255,255,255,.08)}
+.cd-unit-label{font-size:9px;color:#a8a29e;font-weight:600;text-transform:uppercase}
+.cd-colon{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:22px;font-weight:800;color:#dc2626;margin-top:-10px;animation:none}
+.price-strip{
+background:linear-gradient(135deg,#fff8dc,#ffe9a8);
+padding:12px 14px;
+border:2px solid #f59e0b;
+border-radius:14px;
+margin:12px;
+box-shadow:0 6px 18px rgba(245,158,11,.35);
+animation:pricePulse 1.4s ease-in-out infinite;
+}
+.price-top{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+}
+.ps-old{
+font-size:16px;
+color:#6b7280;
+text-decoration:line-through;
+font-weight:700;
+}
+.ps-new{
+font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+font-size:40px;
+font-weight:900;
+color:#dc2626;
+line-height:1;
+text-shadow:0 2px 6px rgba(220,38,38,.25);
+}
+.ps-off-badge{
+background:linear-gradient(135deg,#dc2626,#991b1b);
+color:#fff;
+font-size:14px;
+font-weight:800;
+padding:5px 10px;
+border-radius:999px;
+box-shadow:0 4px 10px rgba(220,38,38,.4);
+animation:badgeBlink .8s infinite;
+}
+/* Premium Pulse Animation */
+@keyframes pricePulse{
+0%,100%{
+transform:scale(1);
+box-shadow:0 6px 18px rgba(245,158,11,.35);
+}
+50%{
+transform:scale(1.04);
+box-shadow:0 0 28px rgba(245,158,11,.75);
+}
+}
+/* Badge Blink */
+@keyframes badgeBlink{
+0%,100%{
+opacity:1;
+transform:scale(1);
+}
+50%{
+opacity:.55;
+transform:scale(1.08);
+}
+}
+.price-note{
+text-align:center;
+font-size:14px;
+font-weight:700;
+color:#b45309;
+margin-top:6px;
+animation:noteFlash 1.2s infinite;
+}
+@keyframes noteFlash{
+0%,100%{opacity:1;}
+50%{opacity:.45;}
+}
+.ps-save-row{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;margin-top:8px}
+.ps-save,.ps-cod{font-size:13px;color:#166534;font-weight:700;background:#dcfce7;padding:4px 12px;border-radius:99px;border:1px solid #86efac}
+.info-row{display:flex;align-items:stretch;border-bottom:1px solid #e5e7eb}
+.stock-strip{background:#fffbeb;padding:7px 10px;display:flex;align-items:center;gap:6px;flex:1;border-right:1px solid #fde68a}
+.stock-label{font-size:14px;color:#92400e;font-weight:700;white-space:nowrap;flex-shrink:0}
+.stock-label span{color:#dc2626}
+.stock-track{flex:1;height:7px;background:#e5e7eb;border-radius:99px;overflow:hidden}
+.stock-fill{height:100%;width:22%;background:linear-gradient(90deg,#16a34a,#22c55e);border-radius:99px}
+.location-proof{background:#eff6ff;padding:7px 8px;display:flex;align-items:center;gap:5px;font-size:14px;color:#1d4ed8;font-weight:600;flex:1}
+.lp-dot{width:7px;height:7px;border-radius:50%;background:#22c55e;flex-shrink:0;animation:lpdot 1.2s ease-in-out infinite}
+@keyframes lpdot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.6}}
+.progress-steps{display:flex;align-items:center;padding:8px 14px;background:#fafafa;border-bottom:1px solid #f3f4f6}
+.ps-step{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;flex:1;color:#9ca3af}
+.ps-step.done{color:#16a34a}
+.ps-step.active{color:#dc2626}
+.ps-circle{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:#e5e7eb;color:#9ca3af}
+.ps-step.done .ps-circle{background:#16a34a;color:#fff}
+.ps-step.active .ps-circle{background:#dc2626;color:#fff;box-shadow:0 0 0 3px rgba(220,38,38,.2)}
+.ps-line{flex:1;height:2px;background:#e5e7eb;margin-bottom:14px}
+.ps-line.done{background:#16a34a}
+.form-fields{padding:10px 12px 4px}
+#orderForm2{margin:0!important;padding:0!important}
+#orderForm2 .field-group{margin:0 0 12px!important;padding:0!important}
+#orderForm2 .field-group:last-child{margin-bottom:3px!important}
+#orderForm2 .field-label{font-size:16px;font-weight:700;color:#111827;margin:0 0 5px!important;padding:0!important;display:flex;align-items:center;justify-content:space-between;line-height:1.35}
+.field-status{font-size:13px;font-weight:700;opacity:0;transition:opacity .3s}
+.field-status.ok{color:#16a34a;opacity:1}
+.field-status.err{color:#dc2626;opacity:1}
+#orderForm2 .field-wrap{position:relative;margin:0!important;padding:0!important;line-height:1}
+#orderForm2 .field-ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:21px;line-height:1;pointer-events:none;z-index:2}
+#orderForm2 .field-tick{position:absolute;right:13px;top:50%;transform:translateY(-50%);font-size:20px;line-height:1;opacity:0;transition:opacity .3s;z-index:2}
+.field-tick.show{opacity:1}
+#orderForm2 .field-inp{display:block;width:100%;min-height:60px;margin:0!important;padding:15px 42px 15px 50px!important;font-size:19px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.35;color:#111827;border:3px solid #374151;border-radius:12px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.field-inp::placeholder{color:#9ca3af;font-size:16px}
+.field-inp:focus{outline:none;border-color:#1f2937;box-shadow:0 0 0 3px rgba(31,41,55,.1)}
+.field-inp.valid{border-color:#16a34a!important;box-shadow:0 0 0 3px rgba(22,163,74,.15)!important;background:#f0fdf4}
+.field-inp.invalid{border-color:#dc2626!important;box-shadow:0 0 0 3px rgba(220,38,38,.1)!important}
+.submit-area{padding:4px 12px 12px}
+.submit-btn{width:100%;padding:17px 16px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:18px;font-weight:800;color:#fff;border:none;border-radius:12px;cursor:pointer;background:linear-gradient(135deg,#16a34a,#15803d);box-shadow:0 4px 14px rgba(22,163,74,.45);position:relative;overflow:hidden;transition:transform .15s;animation:shake-btn 2.5s ease-in-out infinite}
+@keyframes shake-btn{0%,100%{transform:translateX(0)}5%{transform:translateX(-4px)}10%{transform:translateX(4px)}15%{transform:translateX(-3px)}20%{transform:translateX(3px)}25%{transform:translateX(0)}}
+.submit-btn::before{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;background:rgba(255,255,255,.18);transform:skewX(-20deg);animation:shine 3s ease-in-out infinite}
+@keyframes shine{0%{left:-60%}60%,100%{left:130%}}
+.submit-btn:disabled{background:#9ca3af;animation:none;box-shadow:none;cursor:not-allowed}
+.btn-main{display:block;font-size:18px}
+
+
+/* ===== NEW REVIEW SECTION ===== */
+.rv-section{padding:16px 10px 24px;max-width:100%}
+.rv-header{text-align:center;margin-bottom:14px}
+.rv-header h2{font-size:18px;font-weight:900;color:#ba0009;margin-bottom:3px}
+.rv-header p{font-size:14px;color:#555}
+.trust-strip{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;background:#fffbeb;border:1.5px solid #fde68a;border-radius:12px;padding:8px 10px;margin-bottom:14px}
+.ts-item{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:#92400e}
+.rv-summary{background:#fff5f5;border:2px solid #f5c4c4;border-radius:14px;padding:12px;display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.rv-big-score{text-align:center;flex-shrink:0}
+.rv-big-num{font-size:40px;font-weight:900;color:#ba0009;line-height:1}
+.rv-big-stars{font-size:16px;color:#ff9900;letter-spacing:1px}
+.rv-big-label{font-size:12px;color:#888;margin-top:2px}
+.rv-bars{flex:1;min-width:12px}
+.rb-row{display:flex;align-items:center;gap:5px;margin-bottom:4px}
+.rb-label{font-size:12px;color:#333;width:20px;text-align:right;flex-shrink:0}
+.rb-track{flex:1;height:7px;background:#f0e0e0;border-radius:99px;overflow:hidden}
+.rb-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#ff7b00,#ba0009)}
+.rb-count{font-size:10px;color:#888;width:28px;flex-shrink:0}
+.rv-totals{display:flex;flex-direction:column;gap:5px;flex-shrink:0}
+.rv-stat{background:#fff;border:1px solid #fca5a5;border-radius:9px;padding:6px 10px;text-align:center}
+.rv-stat-num{font-size:16px;font-weight:900;color:#ba0009}
+.rv-stat-lbl{font-size:12px;color:#666}
+.rv-filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.rv-filter{padding:5px 11px;border-radius:99px;border:1.5px solid #fca5a5;font-size:16px;font-weight:700;background:#fff;color:#ba0009;cursor:pointer;transition:.2s;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.rv-filter.active,.rv-filter:hover{background:#ba0009;color:#fff;border-color:#ba0009}
+
+/* Grid — 2 col on mobile too */
+.rv-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+/* Card base */
+.rv-card{background:#fff;border:1.5px solid #fde8e8;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(186,0,9,.07)}
+.rv-card-header{background:linear-gradient(90deg,#ba0009,#d63031);padding:8px 10px;display:flex;align-items:center;gap:7px}
+/* REAL AVATAR with img */
+.rv-avatar-circle{width:36px;height:36px;border-radius:50%;overflow:hidden;flex-shrink:0;border:2px solid rgba(255,255,255,.5)}
+.rv-avatar-circle img{width:100%;height:100%;object-fit:cover;display:block}
+.rv-name-block{flex:1;min-width:0}
+.rv-cname{font-size:14px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rv-cloc{font-size:14px;color:rgba(255,255,255,.8)}
+.rv-cbadge{background:#FFD700;color:#7a0000;font-size:8px;font-weight:900;padding:2px 6px;border-radius:99px;white-space:nowrap;flex-shrink:0}
+
+/* Result image inside card */
+.rv-result-img{width:100%;height:110px;object-fit:cover;display:block}
+.rv-photo-placeholder{width:100%;height:110px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px}
+
+/* Before/After pair */
+.rv-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.rv-ba-img{width:100%;height:110px;object-fit:cover;display:block}
+.rv-ba-label{text-align:center;font-size:16px;font-weight:800;padding:3px;color:#fff}
+.rv-ba-before{background:#c0392b}
+.rv-ba-after{background:#16a34a}
+
+.rv-body{padding:8px 10px 10px}
+.rv-stars-row{display:flex;align-items:center;gap:5px;margin-bottom:4px}
+.rv-stars{font-size:17px;color:#ff9900}
+.rv-days-pill{font-size:14px;color:#888;background:#f5f5f5;padding:1px 6px;border-radius:99px}
+.rv-text{font-size:15px;color:#333;line-height:1.6;margin-bottom:6px}
+.rv-text strong{color:#ba0009}
+.rv-taglist{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px}
+.rv-tg{background:#fff0f0;border:1px solid #fca5a5;color:#ba0009;font-size:9px;font-weight:700;padding:2px 6px;border-radius:99px}
+.rv-helpful-row{font-size:15px;color:#888;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.rv-helpful-btn{font-size:14px;color:#ba0009;font-weight:700;cursor:pointer;border:none;background:none;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;padding:0}
+
+/* Full-width card */
+.rv-full{grid-column:1/-1}
+
+/* WhatsApp bubble */
+.rv-wa-box{background:#e9fbe9;padding:8px 12px;border-bottom:1.5px solid #fde8e8}
+.rv-wa-label{font-size:15px;color:#166534;font-weight:700;margin-bottom:5px}
+.rv-wa-bubble{background:#dcfce7;border-radius:0 10px 10px 10px;padding:8px 10px;font-size:11px;color:#14532d;max-width:90%;line-height:1.55}
+.rv-wa-time{font-size:14px;color:#166534;margin-top:3px;text-align:right}
+
+/* Stats row in gold card */
+.rv-stats-row{background:#fffbeb;padding:8px 12px;border-bottom:1px solid #fde68a;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rv-stat-block{text-align:center;min-width:60px}
+.rv-stat-big{font-size:20px;font-weight:900;color:#ba0009}
+.rv-stat-small{font-size:15px;color:#555}
+.rv-stat-divider{width:1px;height:32px;background:#fde68a;flex-shrink:0}
+
+/* Load More */
+.rv-load-more{display:block;width:100%;max-width:280px;margin:16px auto 0;padding:13px;background:linear-gradient(135deg,#ba0009,#d63031);color:#fff;border:none;border-radius:99px;font-size:18px;font-weight:800;cursor:pointer;text-align:center;box-shadow:0 4px 14px rgba(186,0,9,.35);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+
+
+/* ===== HERBAL + BEFORE/AFTER COMPONENTS ===== */
+.herbal-section{
+padding:55px 18px;
+background:linear-gradient(180deg,#fff8f2,#ffffff);
+}
+
+.herbal-title{
+text-align:center;
+font-size:34px;
+font-weight:800;
+line-height:1.2;
+color:#222;
+}
+
+.herbal-title span{
+color:#0c8b43;
+}
+
+.herbal-sub{
+max-width:700px;
+margin:15px auto 35px;
+text-align:center;
+font-size:18px;
+line-height:1.8;
+color:#555;
+}
+
+.herbal-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+max-width:900px;
+margin:auto;
+}
+
+.herb-card{
+background:#fff;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:border-color .18s ease;
+border:1px solid #eef1ef;
+}
+
+.herb-card:hover{transform:none;box-shadow:0 12px 26px rgba(0,0,0,.10)}
+
+.herb-card img{
+width:100%;
+aspect-ratio:1/1;
+object-fit:cover;
+display:block;
+}
+
+.herb-content{
+padding:18px;
+}
+
+.herb-name{
+font-size:22px;
+font-weight:800;
+color:#111;
+margin-bottom:8px;
+}
+
+.herb-text{
+font-size:15px;
+line-height:1.7;
+color:#555;
+}
+
+.benefit-box{
+margin-top:45px;
+background:#fff;
+border-radius:25px;
+padding:25px;
+box-shadow:0 10px 35px rgba(0,0,0,.08);
+max-width:900px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.benefit-title{
+text-align:center;
+font-size:28px;
+font-weight:800;
+margin-bottom:22px;
+color:#222;
+}
+
+.benefit-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.benefit{
+background:#f4fff8;
+border-radius:14px;
+padding:16px;
+font-size:17px;
+font-weight:700;
+color:#18864a;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.herbal-section{
+padding:35px 12px;
+}
+
+.herbal-title{
+font-size:24px;
+line-height:1.3;
+}
+
+.herbal-sub{
+font-size:14px;
+line-height:1.6;
+margin-bottom:20px;
+}
+
+.herbal-grid{
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+}
+
+.herb-card{
+border-radius:14px;
+}
+
+.herb-card img{
+aspect-ratio:1/1;
+}
+
+.herb-content{
+padding:10px;
+}
+
+.herb-name{
+font-size:15px;
+margin-bottom:5px;
+line-height:1.3;
+}
+
+.herb-text{
+font-size:11px;
+line-height:1.45;
+}
+
+.benefit-box{
+margin-top:25px;
+padding:18px;
+border-radius:18px;
+}
+
+.benefit-title{
+font-size:22px;
+margin-bottom:15px;
+}
+
+.benefit-grid{
+grid-template-columns:1fr;
+gap:10px;
+}
+
+.benefit{
+padding:12px;
+font-size:14px;
+}
+
+}
+
+
+/* ===== 3 BEFORE + 3 AFTER GIF COMPARISON — START ===== */
+.ba3-section{
+  overflow:hidden;
+}
+.ba3-title{
+  text-align:center;
+  font-size:27px;
+  line-height:1.35;
+  font-weight:900;
+  color:#222;
+  margin:0 0 8px;
+}
+.ba3-subtitle{
+  text-align:center;
+  font-size:15px;
+  line-height:1.6;
+  color:#666;
+  margin:0 0 20px;
+}
+.ba3-pair{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);
+  align-items:center;
+  gap:10px;
+  margin-bottom:20px;
+}
+.ba3-pair:last-child{
+  margin-bottom:0;
+}
+.ba3-card{
+  min-width:0;
+  background:#fff;
+  border:1px solid #e8e8e8;
+  border-radius:17px;
+  overflow:hidden;
+  box-shadow:0 8px 22px rgba(0,0,0,.08);
+}
+.ba3-label{
+  text-align:center;
+  font-size:18px;
+  font-weight:900;
+  line-height:1.2;
+  padding:10px 7px;
+}
+.ba3-before .ba3-label{
+  background:#fff1f1;
+  color:#b42318;
+  border-bottom:1px solid #ffd7d7;
+}
+.ba3-after .ba3-label{
+  background:#ecfdf3;
+  color:#067647;
+  border-bottom:1px solid #b7ebc8;
+}
+.ba3-gif{
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  background:#f5f5f5;
+}
+.ba3-desc{
+  padding:11px 12px 13px;
+  font-size:18px;
+  line-height:1.55;
+  color:#444;
+  background:#fff;
+  min-height:66px;
+  text-align:left;
+}
+.ba3-desc strong{
+  color:#222;
+}
+.ba3-arrow{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:auto;
+  background:linear-gradient(135deg,#ff8a00,#e53935);
+  color:#fff;
+  font-size:24px;
+  font-weight:900;
+  box-shadow:0 6px 16px rgba(229,57,53,.25);
+}
+@media(max-width:768px){
+  .ba3-title{
+    font-size:26px;
+  }
+  .ba3-subtitle{
+    font-size:16px;
+    margin-bottom:15px;
+  }
+  .ba3-pair{
+    grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);
+    gap:5px;
+    margin-bottom:14px;
+  }
+  .ba3-card{
+    border-radius:12px;
+  }
+  .ba3-label{
+    font-size:16px;
+    padding:8px 3px;
+  }
+  .ba3-arrow{
+    width:28px;
+    height:28px;
+    font-size:18px;
+  }
+  .ba3-desc{
+    padding:8px 7px 9px;
+    font-size:16px;
+    line-height:1.45;
+    min-height:58px;
+  }
+}
+/* ===== 3 BEFORE + 3 AFTER GIF COMPARISON — END ===== */
+
+
+/* ===== FORM + FEATURE SECTION TARGETED FIXES ===== */
+/* ----- FORM: refine screenshot colors and remove any accidental blue outer ring ----- */
+html body .order-wrapper{
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  background:transparent!important;
+}
+html body .form-card{
+  border:2px solid #C99A27!important;
+  outline:0!important;
+  box-shadow:
+    0 18px 42px rgba(10,52,38,.18),
+    0 0 0 4px rgba(212,170,58,.10)!important;
+}
+html body .fc-header{
+  background:linear-gradient(135deg,#06271C 0%,#0D4934 58%,#176448 100%)!important;
+  border-bottom:2px solid #D7AE3E!important;
+}
+
+/* Product/timer strip remains dark premium, but image and timer stand out */
+html body .countdown-section{
+  background:linear-gradient(135deg,#052219 0%,#0B3D2D 58%,#104C37 100%)!important;
+}
+html body .cd-product-img{
+  border:2px solid #D7AE3E!important;
+  box-shadow:0 5px 14px rgba(0,0,0,.28)!important;
+}
+html body .cd-oil-badge{
+  background:linear-gradient(180deg,#FFE998,#D6AA32)!important;
+  color:#173126!important;
+  border:1px solid #FFF1B8!important;
+}
+html body .cd-stars{color:#FFD760!important;}
+html body .cd-box{
+  background:linear-gradient(180deg,#237454,#0A3A29)!important;
+  border:1.5px solid #D8AF45!important;
+  color:#FFF3BE!important;
+}
+
+/* Price card: premium champagne, stronger hierarchy */
+html body .price-strip{
+  background:
+    radial-gradient(circle at 15% 10%,rgba(255,255,255,.72),transparent 26%),
+    linear-gradient(135deg,#FFF8D9 0%,#F5D66E 55%,#E7BA3E 100%)!important;
+  border:2px solid #B78418!important;
+  border-radius:16px!important;
+  box-shadow:0 7px 0 #A27318,0 13px 25px rgba(120,84,16,.22),0 0 18px rgba(231,186,62,.25)!important;
+}
+html body .ps-new{color:#8B211A!important;text-shadow:0 1px 0 rgba(255,255,255,.45)!important;}
+html body .ps-off-badge{
+  background:linear-gradient(180deg,#247554,#0B3B2A)!important;
+  border:1px solid #F0D77B!important;
+  box-shadow:0 4px 10px rgba(10,52,38,.20)!important;
+}
+
+/* Stock/location strip now belongs to same luxury palette; removes the odd blue patch */
+html body .info-row{
+  background:#FFFAEC!important;
+  border-bottom:1px solid #E9D79A!important;
+}
+html body .stock-strip{
+  background:linear-gradient(90deg,#FFF9E7,#FFF5D5)!important;
+  border-right:1px solid #E5CE7A!important;
+}
+html body .stock-label{color:#7B4A12!important;}
+html body .stock-fill{background:linear-gradient(90deg,#C9971F,#E2BC4A)!important;}
+html body .location-proof{
+  background:linear-gradient(90deg,#EDF7EF,#E3F1E7)!important;
+  color:#0D5C3D!important;
+  border-left:0!important;
+}
+html body .lp-dot{background:#1E8B5B!important;}
+
+/* Input fields: emerald outline + gold focus, cleaner than charcoal */
+html body .field-label{color:#102B21!important;}
+html body .field-inp{
+  border:2px solid #315947!important;
+  background:#FFFEFA!important;
+  color:#142A21!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8)!important;
+}
+html body .field-inp:focus{
+  outline:none!important;
+  border-color:#C69624!important;
+  box-shadow:0 0 0 4px rgba(212,170,58,.18),0 4px 12px rgba(10,52,38,.08)!important;
+}
+html body .field-inp.valid{
+  border-color:#168355!important;
+  box-shadow:0 0 0 3px rgba(22,131,85,.13)!important;
+}
+html body .field-inp.invalid{
+  border-color:#B94336!important;
+  box-shadow:0 0 0 3px rgba(185,67,54,.10)!important;
+}
+
+/* Submit button remains the strongest CTA */
+html body .submit-btn{
+  background:linear-gradient(180deg,#2E9066 0%,#155E42 48%,#082E21 100%)!important;
+  border:2px solid #E7C55F!important;
+  box-shadow:0 7px 0 #052319,0 14px 28px rgba(7,31,23,.30),0 0 20px rgba(212,170,58,.28)!important;
+}
+
+/* ----- Feature section is now a real premium box (clean structure, no pseudo-wrapper) ----- */
+html body .offer-strip,
+html body .price-strip,
+html body .button-bottom a,
+html body .submit-btn,
+html body .sticky-offer-box,
+html body .sticky-offer-box .order-btn,
+html body .cd-box{
+  will-change:transform,filter;
+}
+
+
+/* ===== CLEAN TOP SPACING + REAL FEATURE BOX ===== */
+.top-hero-box,
+.feature-explain-box{
+  box-sizing:border-box;
+}
+.feature-explain-box .feature-explain-title{
+  margin:0 0 16px!important;
+  padding:4px 4px 14px!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  color:#0A3426!important;
+}
+.feature-explain-box .feature-explain-title::before{
+  content:"✦"!important;
+  position:static!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:29px!important;
+  height:29px!important;
+  margin-right:8px!important;
+  border-radius:50%!important;
+  background:linear-gradient(145deg,#FFF0A6,#D4AA3A 58%,#A97918)!important;
+  color:#0A3426!important;
+  border:1px solid #FFF4BF!important;
+  vertical-align:3px!important;
+}
+.feature-explain-box .feature-explain-title::after{
+  content:""!important;
+  display:block!important;
+  width:92px!important;
+  height:3px!important;
+  margin:12px auto 0!important;
+  border-radius:99px!important;
+  background:linear-gradient(90deg,transparent,#D4AA3A,transparent)!important;
+}
+.feature-explain-box .result-section{
+  margin:0!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.feature-explain-box .result-card{
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.feature-explain-box .result-image img{
+  border-radius:14px!important;
+  box-shadow:0 6px 16px rgba(10,52,38,.10)!important;
+}
+.feature-explain-box .benefits li{
+  border-left:4px solid #C99A27!important;
+  background:linear-gradient(90deg,#F1F8F2,#FFFDF5)!important;
+}
+@media(max-width:768px){
+  .top-hero-box,
+  .feature-explain-box{
+    margin-left:8px!important;
+    margin-right:8px!important;
+    width:auto!important;
+  }
+  .feature-explain-box{
+    padding:13px!important;
+  }
+  .feature-explain-box .feature-explain-title{
+    font-size:22px!important;
+    padding:2px 2px 12px!important;
+  }
+}
+
+/* ===== FAQ / CTA STRUCTURE ===== */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-y}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:linear-gradient(145deg,#fff8e8 0%,#f3f8ed 42%,#fff4df 72%,#edf7ef 100%);color:#111827;padding-bottom:60px}
+
+
+/* ── HERO ── */
+.hero{background:linear-gradient(135deg,#14532d,#16a34a);padding:28px 16px 24px;text-align:center}
+.hero-icon{font-size:40px;margin-bottom:10px}
+.hero h1{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:24px;font-weight:800;color:#fff;line-height:1.3;margin-bottom:6px}
+.hero p{font-size:16px;color:rgba(255,255,255,.85);line-height:1.6}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:16px;font-weight:700;padding:5px 14px;border-radius:99px;margin-top:12px}
+
+
+/* ── FAQ WRAPPER ── */
+.faq-wrap{max-width:520px;margin:14px auto 0;padding:0 14px}
+
+/* ── FAQ ITEM ── */
+.faq-item{background:#fff;border:1.5px solid #e5e7eb;border-radius:14px;margin-bottom:10px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:#16a34a;box-shadow:0 3px 14px rgba(22,163,74,.1)}
+.faq-item.hidden{display:none}
+
+.faq-btn{width:100%;background:none;border:none;padding:15px 16px;display:flex;align-items:center;gap:12px;cursor:pointer;text-align:left;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.faq-btn:hover .faq-q{color:#16a34a}
+
+.faq-num{width:28px;height:28px;border-radius:8px;background:#f0fdf4;border:1px solid #bbf7d0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#16a34a;flex-shrink:0;transition:.2s}
+.faq-item.open .faq-num{background:#16a34a;color:#fff;border-color:#16a34a}
+
+.faq-q{flex:1;font-size:16px;font-weight:700;color:#111827;line-height:1.4;transition:color .2s}
+.faq-item.open .faq-q{color:#16a34a}
+
+.faq-arrow{font-size:12px;color:#9ca3af;flex-shrink:0;transition:transform .25s}
+.faq-item.open .faq-arrow{transform:rotate(180deg);color:#16a34a}
+
+.faq-ans{display:none;padding:0 16px 15px 56px;font-size:16px;color:#374151;line-height:1.75}
+.faq-item.open .faq-ans{display:block}
+.faq-ans strong{color:#16a34a}
+.faq-ans ul{margin:8px 0 0 16px;display:flex;flex-direction:column;gap:4px}
+.faq-ans ul li{font-size:15px;color:#374151}
+
+/* Category label inside question */
+.faq-cat-tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 7px;border-radius:99px;margin-bottom:4px}
+.tag-product{background:#f0fdf4;color:#166534}
+.tag-delivery{background:#eff6ff;color:#1d4ed8}
+.tag-payment{background:#fefce8;color:#854d0e}
+.tag-usage{background:#fdf4ff;color:#7e22ce}
+.tag-result{background:#fff0f0;color:#be123c}
+
+/* ── CTA BLOCK ── */
+.cta-block{max-width:520px;margin:20px auto 0;padding:0 14px}
+.cta-card{background:linear-gradient(135deg,#14532d,#16a34a);border-radius:16px;padding:20px 18px;text-align:center;color:#fff}
+.cta-card h3{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:18px;font-weight:800;margin-bottom:6px}
+.cta-card p{font-size:13px;opacity:.9;margin-bottom:14px;line-height:1.6}
+.cta-btn{display:inline-block;background:#fff700;color:#14532d;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;font-weight:800;padding:13px 30px;border-radius:99px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.cta-btn:hover{background:#fde047}
+.cta-badges{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.cta-bdg{font-size:11px;color:rgba(255,255,255,.85);font-weight:600;display:flex;align-items:center;gap:4px}
+
+/* ── NO RESULT ── */
+.no-result{text-align:center;padding:30px 20px;color:#9ca3af;font-size:14px;display:none}
+.no-result .nr-icon{font-size:36px;margin-bottom:8px}
+
+/* ── FOOTER ── */
+.foot{max-width:520px;margin:16px auto 0;padding:0 14px 10px;text-align:center;font-size:11px;color:#9ca3af}
+
+
+/* ===== FINAL LUXURY PREMIUM THEME ===== */
+:root{
+  --vf-emerald:#0A3426;
+  --vf-emerald2:#14583F;
+  --vf-emerald3:#1D7451;
+  --vf-gold:#D4AA3A;
+  --vf-gold2:#F0D77B;
+  --vf-gold3:#A97918;
+  --vf-ivory:#FFF9EA;
+  --vf-cream:#F6EFD9;
+  --vf-card:#FFFCF4;
+  --vf-ink:#173126;
+}
+
+/* ===== GLOBAL PAGE — visibly different premium backdrop ===== */
+html{background:#0A3426!important;}
+body{
+  background:
+    radial-gradient(circle at 12% 8%,rgba(240,215,123,.28),transparent 24%),
+    radial-gradient(circle at 88% 22%,rgba(29,116,81,.24),transparent 28%),
+    linear-gradient(135deg,#EFE5C8 0%,#FFF9EA 28%,#EAF4E8 62%,#F6E9C9 100%)!important;
+  color:var(--vf-ink)!important;
+}
+.main-page-shell{
+  background:transparent!important;
+  padding-top:12px!important;
+  padding-bottom:18px!important;
+}
+.main-page-shell>.row,
+.main-page-shell>.row>.col-lg-9{background:transparent!important;}
+
+/* ===== TOP NEWS BAR — red replaced by luxury emerald/gold ===== */
+.news-navbar{
+  background:#071F17!important;
+  border-bottom:2px solid var(--vf-gold)!important;
+  box-shadow:0 5px 18px rgba(3,22,15,.35)!important;
+}
+.navbar-top{
+  background:linear-gradient(90deg,#071F17 0%,#0E422F 52%,#071F17 100%)!important;
+}
+.channel-logo-box{
+  background:linear-gradient(145deg,#FFF0A6,#D4AA3A)!important;
+  color:#0A3426!important;
+  border:2px solid #FFF6D2!important;
+}
+.channel-name-main{color:#F2D56D!important;}
+.breaking-strip{background:#09271D!important;border-top:1px solid rgba(240,215,123,.35)!important;}
+.breaking-label{
+  background:linear-gradient(135deg,#F2D56D,#C89422)!important;
+  color:#0A3426!important;
+}
+.ticker-item{color:#FFF9EA!important;}
+.ticker-item::before,.ticker-sep{color:#E6C657!important;}
+
+/* ===== FIRST HEADLINE — unmistakable hero treatment ===== */
+.main-page-shell .col-lg-9 > h2.md-5,
+.main-page-shell .col-lg-9 > h2.mb-3{
+  background:linear-gradient(135deg,#0A3426,#155A40)!important;
+  color:#FFF9E8!important;
+  border:2px solid #D4AA3A!important;
+  border-left:7px solid #F0D77B!important;
+  border-radius:20px!important;
+  padding:20px 18px!important;
+  box-shadow:0 14px 30px rgba(10,52,38,.22),inset 0 0 0 1px rgba(255,255,255,.05)!important;
+  text-shadow:0 2px 3px rgba(0,0,0,.25)!important;
+}
+
+/* ===== FREE OIL OFFER — bright premium gold jewel ===== */
+.offer-strip{
+  position:relative!important;
+  background:linear-gradient(135deg,#F7E6A0 0%,#D7AC38 48%,#B77F16 100%)!important;
+  color:#0A3426!important;
+  border:2px solid #FFF2B3!important;
+  border-radius:19px!important;
+  box-shadow:0 10px 0 #8C6412,0 18px 32px rgba(123,88,13,.25),0 0 24px rgba(240,215,123,.38)!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.45)!important;
+  animation:vfOfferPulse 1.55s ease-in-out infinite!important;
+}
+.offer-strip span{color:#173126!important;text-shadow:none!important;}
+@keyframes vfOfferPulse{
+  0%,100%{transform:scale(1);filter:brightness(1);}
+  50%{transform:scale(1.018);filter:brightness(1.06);}
+}
+
+/* ===== OUTER CONTENT SECTIONS — clear separation, no nested shrink ===== */
+.premium-box{
+  position:relative!important;
+  background:linear-gradient(180deg,rgba(255,253,247,.99),rgba(255,248,229,.98))!important;
+  border:2px solid rgba(180,132,29,.66)!important;
+  border-radius:22px!important;
+  padding:18px!important;
+  margin:34px auto!important;
+  box-shadow:0 14px 34px rgba(10,52,38,.12),0 0 0 5px rgba(255,255,255,.40)!important;
+  overflow:hidden!important;
+}
+.premium-box::before{
+  content:""!important;
+  position:absolute!important;
+  top:0!important;left:0!important;right:0!important;
+  height:6px!important;
+  background:linear-gradient(90deg,#0A3426 0%,#D4AA3A 48%,#0A3426 100%)!important;
+}
+.premium-box:hover{
+  border-color:#C79825!important;
+  box-shadow:0 16px 38px rgba(10,52,38,.15),0 0 0 5px rgba(240,215,123,.08)!important;
+  transform:none!important;
+}
+/* inner frames stay flat so content stays big */
+.premium-box .alert,
+.premium-box .review-video-card,
+.premium-box .result-card,
+.premium-box .ba3-card{
+  box-shadow:none!important;
+}
+.premium-box .alert{border:0!important;background:rgba(248,244,232,.72)!important;}
+
+/* ===== SECTION TITLES ===== */
+.premium-title,.herbal-title,.result-content h2,.rv-header h2{
+  color:#0A3426!important;
+  text-shadow:0 1px 0 #fff!important;
+}
+.premium-title::after{
+  content:""!important;
+  display:block!important;
+  width:92px!important;
+  height:5px!important;
+  margin:13px auto 0!important;
+  border-radius:99px!important;
+  background:linear-gradient(90deg,#0A3426,#D4AA3A,#0A3426)!important;
+}
+.premium-text{color:#33463D!important;}
+
+/* ===== ALL PRIMARY ORDER BUTTONS — metallic emerald 3D ===== */
+.button-bottom a,
+.btn,
+.cta-btn{
+  position:relative!important;
+  overflow:hidden!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+  background:linear-gradient(180deg,#27845D 0%,#155C41 48%,#0A3828 100%)!important;
+  color:#FFFDF3!important;
+  border:2px solid #E0BB58!important;
+  border-radius:999px!important;
+  font-weight:900!important;
+  letter-spacing:.2px!important;
+  text-decoration:none!important;
+  text-shadow:0 2px 2px rgba(0,0,0,.25)!important;
+  box-shadow:0 7px 0 #06271C,0 13px 24px rgba(7,31,23,.28),0 0 16px rgba(212,170,58,.30)!important;
+  animation:vfBtnPulse 1.75s ease-in-out infinite!important;
+}
+.button-bottom{text-align:center!important;}
+.button-bottom a{width:min(360px,94%)!important;margin:0 auto!important;padding:16px 22px!important;font-size:20px!important;line-height:1.25!important;cursor:pointer!important;}
+.button-bottom a::after,.btn::after,.cta-btn::after{
+  content:""!important;
+  position:absolute!important;
+  top:-70%!important;left:-45%!important;
+  width:24%!important;height:240%!important;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.70),transparent)!important;
+  transform:skewX(-22deg)!important;
+  animation:vfShine 2.7s ease-in-out infinite!important;
+}
+@keyframes vfBtnPulse{
+  0%,100%{transform:translateY(0) scale(1);filter:brightness(1);}
+  50%{transform:translateY(-2px) scale(1.025);filter:brightness(1.08);}
+}
+@keyframes vfShine{0%,55%{left:-45%;opacity:0}63%{opacity:1}88%,100%{left:125%;opacity:0}}
+
+/* ===== FORM — luxury framing ===== */
+.form-card{
+  background:linear-gradient(180deg,#FFFDF8,#FFF7E4)!important;
+  border:2px solid #C99A27!important;
+  box-shadow:0 18px 42px rgba(10,52,38,.19),0 0 0 5px rgba(240,215,123,.09)!important;
+}
+.fc-header{
+  background:linear-gradient(135deg,#071F17,#166146)!important;
+  color:#FFF9EA!important;
+  border-bottom:2px solid #D4AA3A!important;
+}
+.countdown-section{
+  background:linear-gradient(135deg,#061D15,#0E3F2E)!important;
+  border-bottom:1px solid rgba(240,215,123,.35)!important;
+}
+.cd-box{
+  background:linear-gradient(180deg,#237454,#0C3B2A)!important;
+  color:#FFF5C9!important;
+  border:1.5px solid #D8AF45!important;
+  box-shadow:0 4px 12px rgba(0,0,0,.25),0 0 13px rgba(212,170,58,.28)!important;
+  animation:vfTimerGlow 1.25s ease-in-out infinite!important;
+}
+.cd-colon{color:#E6C65B!important;}
+@keyframes vfTimerGlow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.15)}}
+.price-strip{
+  background:linear-gradient(135deg,#FFF7D6 0%,#F6D97D 52%,#E6BC47 100%)!important;
+  border:2px solid #B9851B!important;
+  box-shadow:0 8px 0 #A37318,0 14px 28px rgba(169,115,24,.20),0 0 18px rgba(240,215,123,.26)!important;
+  animation:vfPricePulse 1.5s ease-in-out infinite!important;
+}
+@keyframes vfPricePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.ps-new{color:#7A281C!important;}
+.ps-off-badge{background:linear-gradient(135deg,#0A3426,#1B6F4F)!important;border:1px solid #F0D77B!important;color:#fff!important;}
+.price-note{color:#6A4A0D!important;}
+
+/* ===== SUBMIT BUTTON — strongest CTA ===== */
+.submit-btn{
+  background:linear-gradient(180deg,#2A8A61 0%,#145C40 48%,#082E21 100%)!important;
+  color:#FFFDF3!important;
+  border:2px solid #E5C35E!important;
+  border-radius:14px!important;
+  box-shadow:0 7px 0 #052319,0 14px 28px rgba(7,31,23,.32),0 0 20px rgba(212,170,58,.34)!important;
+  animation:vfSubmitPulse 1.55s ease-in-out infinite!important;
+}
+@keyframes vfSubmitPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.submit-btn:disabled{background:#9CA3AF!important;border-color:#CBD5E1!important;box-shadow:none!important;animation:none!important;}
+
+/* ===== STICKY — luxury emerald bar + GOLD CTA ===== */
+.sticky-offer-box{
+  background:linear-gradient(135deg,#061D15 0%,#0D3C2C 55%,#15583F 100%)!important;
+  border:2px solid #DDB648!important;
+  box-shadow:0 9px 28px rgba(5,29,21,.45),0 0 20px rgba(212,170,58,.26)!important;
+  animation:vfSticky 1.55s ease-in-out infinite!important;
+}
+.sticky-offer-box .offer-price{color:#FFE781!important;}
+.sticky-offer-box .order-btn{
+  position:relative!important;
+  overflow:hidden!important;
+  background:linear-gradient(180deg,#FFF0A2 0%,#E4BE4F 52%,#BF8D1C 100%)!important;
+  color:#0A3426!important;
+  border:1.5px solid #FFF4BF!important;
+  border-radius:11px!important;
+  font-weight:900!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.50)!important;
+  box-shadow:0 5px 0 #8A6415,0 9px 18px rgba(0,0,0,.26),0 0 16px rgba(240,215,123,.35)!important;
+  animation:vfStickyBtn 1.35s ease-in-out infinite!important;
+}
+@keyframes vfSticky{0%,100%{filter:brightness(1)}50%{filter:brightness(1.06)}}
+@keyframes vfStickyBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.055)}}
+
+/* ===== REVIEW / BEFORE-AFTER / HERBAL visual consistency ===== */
+.rvc-header,.rv-card-header{
+  background:linear-gradient(90deg,#0A3426,#1A6A4A)!important;
+  border-bottom:1px solid #D4AA3A!important;
+}
+.rvc-verified,.rv-cbadge{
+  background:linear-gradient(135deg,#F5DF86,#D2A42F)!important;
+  color:#0A3426!important;
+}
+.review-video-card,.rv-card{
+  border:1px solid rgba(180,132,29,.36)!important;
+  background:#FFFDF7!important;
+}
+.ba3-before .ba3-label{background:#F8EAE6!important;color:#9B3A2C!important;border-bottom:1px solid #E7C1B8!important;}
+.ba3-after .ba3-label{background:#E8F5EC!important;color:#0D6944!important;border-bottom:1px solid #B7DEC5!important;}
+.ba3-card{background:#FFFDF7!important;border:1px solid rgba(180,132,29,.35)!important;}
+.herb-card{background:#FFFDF7!important;border:1px solid rgba(180,132,29,.30)!important;box-shadow:0 8px 22px rgba(10,52,38,.08)!important;}
+.tag{background:#E7F4EB!important;color:#0B5A3B!important;border:1px solid #B8D8C3!important;}
+
+/* ===== MOBILE: keep images/gifs large, but preserve premium separation ===== */
+@media(max-width:768px){
+  body{background:linear-gradient(150deg,#F3E8C9 0%,#FFF9EA 37%,#EDF6EB 72%,#F7EBCB 100%)!important;}
+  .main-page-shell{padding-left:5px!important;padding-right:5px!important;}
+  .premium-box{margin:28px 0!important;padding:11px!important;border-radius:17px!important;border-width:1.5px!important;box-shadow:0 10px 24px rgba(10,52,38,.11)!important;}
+  .premium-box::before{height:5px!important;}
+  .premium-title{font-size:23px!important;line-height:1.42!important;margin-bottom:17px!important;}
+  .main-page-shell .col-lg-9 > h2.md-5,.main-page-shell .col-lg-9 > h2.mb-3{font-size:23px!important;padding:16px 13px!important;border-radius:16px!important;}
+  .offer-strip{margin:18px 0 25px!important;border-radius:16px!important;box-shadow:0 7px 0 #8C6412,0 13px 24px rgba(123,88,13,.20),0 0 17px rgba(240,215,123,.30)!important;}
+  .button-bottom a{width:94%!important;padding:14px 15px!important;font-size:19px!important;}
+  .form-card{border-radius:17px!important;}
+  .ba3-pair{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)!important;gap:4px!important;}
+  .ba3-card{border-radius:10px!important;}
+}
+
+
+/* ===== FINAL FINISHING ===== */
+/* Section heading jewel icon — no extra trust strips */
+html body .premium-title:not(.feature-explain-title)::before,
+html body .herbal-title::before,
+html body .result-content h2::before,
+html body .rv-header h2::before{
+  content:"✦";
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:29px;
+  height:29px;
+  margin-right:8px;
+  vertical-align:3px;
+  border-radius:50%;
+  background:linear-gradient(145deg,#FFF0A6,#D4AA3A 58%,#A97918);
+  color:#0A3426;
+  border:1px solid #FFF4BF;
+  box-shadow:0 4px 10px rgba(126,89,18,.20);
+  font-size:15px;
+  line-height:1;
+  text-shadow:none;
+}
+
+/* Elegant separator between major content cards */
+html body .hf-section-divider{
+  width:min(430px,82%);
+  height:28px;
+  margin:8px auto 6px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  color:#A97918;
+}
+html body .hf-section-divider::before,
+html body .hf-section-divider::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg,transparent,#D4AA3A,transparent);
+}
+html body .hf-section-divider span{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  background:#FFF8DE;
+  border:1px solid #D4AA3A;
+  box-shadow:0 3px 10px rgba(126,89,18,.12);
+  font-size:10px;
+}
+
+/* CTA copy + premium soft shine */
+html body .button-bottom a,
+html body .btn,
+html body .cta-btn,
+html body .order-btn{
+  position:relative!important;
+  overflow:hidden!important;
+}
+html body .button-bottom a::after,
+html body .btn::after,
+html body .cta-btn::after,
+html body .order-btn::after{
+  content:""!important;
+  position:absolute!important;
+  top:-70%!important;
+  left:-48%!important;
+  width:22%!important;
+  height:240%!important;
+  transform:skewX(-22deg)!important;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.48),transparent)!important;
+  animation:hfV7SoftShine 3.7s ease-in-out infinite!important;
+  pointer-events:none!important;
+}
+@keyframes hfV7SoftShine{
+  0%,62%{left:-48%;opacity:0}
+  69%{opacity:.9}
+  90%,100%{left:126%;opacity:0}
+}
+
+/* Before / After: clearer labels and genuinely equal media height */
+html body .ba3-card{
+  display:flex!important;
+  flex-direction:column!important;
+  height:100%!important;
+}
+html body .ba3-label{
+  min-height:42px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  font-weight:900!important;
+  letter-spacing:.15px!important;
+  border-bottom-width:2px!important;
+}
+html body .ba3-before .ba3-label{
+  background:linear-gradient(180deg,#FFF6F1,#FBE8DD)!important;
+  color:#8F3524!important;
+  border-color:#D99B84!important;
+}
+html body .ba3-after .ba3-label{
+  background:linear-gradient(180deg,#F0FAF2,#DFF2E5)!important;
+  color:#0F6542!important;
+  border-color:#8BC39E!important;
+}
+html body .ba3-gif{
+  width:100%!important;
+  height:clamp(165px,30vw,315px)!important;
+  aspect-ratio:auto!important;
+  object-fit:cover!important;
+  flex:0 0 auto!important;
+}
+html body .ba3-desc{
+  flex:1 1 auto!important;
+  min-height:72px!important;
+}
+html body .ba3-arrow{
+  background:linear-gradient(145deg,#F2D56D,#C89422)!important;
+  color:#0A3426!important;
+  border:1px solid #FFF2AE!important;
+  box-shadow:0 5px 14px rgba(126,89,18,.20)!important;
+}
+
+/* Consistent video/review header rhythm */
+html body .rvc-header{
+  min-height:62px!important;
+  padding:9px 12px!important;
+  align-items:center!important;
+}
+html body .rv-card-header{
+  min-height:54px!important;
+  padding:8px 10px!important;
+  align-items:center!important;
+}
+html body .rvc-name,
+html body .rv-cname{line-height:1.25!important;}
+
+/* Long-copy readability: stronger opening line, cleaner spacing */
+html body .premium-text,
+html body .intro{
+  line-height:1.78!important;
+  margin-top:16px!important;
+  margin-bottom:16px!important;
+  letter-spacing:.02px;
+}
+html body .premium-text::first-line,
+html body .intro::first-line{
+  font-weight:700;
+  color:#173F30;
+}
+
+/* Keep section separation obvious without shrinking media */
+html body .premium-box{
+  margin-top:30px!important;
+  margin-bottom:30px!important;
+}
+html body .button-bottom{margin:10px auto 18px!important;text-align:center!important;}
+
+/* Mobile: preserve maximum image/GIF width and readable breathing room */
+@media(max-width:768px){
+  html body .main-page-shell{
+    padding-left:6px!important;
+    padding-right:6px!important;
+  }
+  html body .main-page-shell>.row>.col-lg-9{
+    padding-left:0!important;
+    padding-right:0!important;
+  }
+  html body .premium-box{
+    margin:22px 0!important;
+    padding:11px!important;
+  }
+  html body .hf-section-divider{
+    width:78%;
+    height:22px;
+    margin:0 auto 2px;
+  }
+  html body .premium-title:not(.feature-explain-title)::before,
+  html body .herbal-title::before,
+  html body .result-content h2::before,
+  html body .rv-header h2::before{
+    width:25px;
+    height:25px;
+    margin-right:6px;
+    font-size:13px;
+    vertical-align:2px;
+  }
+  html body .ba3-gif{
+    height:clamp(145px,42vw,205px)!important;
+  }
+  html body .ba3-label{
+    min-height:38px!important;
+    font-size:15px!important;
+  }
+  html body .ba3-desc{
+    min-height:64px!important;
+    font-size:14px!important;
+    line-height:1.5!important;
+  }
+  html body .rvc-header{min-height:58px!important;}
+  html body .rv-card-header{min-height:50px!important;}
+  html body .premium-text,
+  html body .intro{
+    font-size:16px!important;
+    line-height:1.72!important;
+    margin-top:13px!important;
+    margin-bottom:13px!important;
+  }
+  html body .button-bottom a{
+    width:min(350px,94%)!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  html body .button-bottom a::after,
+  html body .btn::after,
+  html body .cta-btn::after,
+  html body .order-btn::after{animation:none!important;}
+}
+
+
+/* =====================================================================
+   FINAL PERFORMANCE + OLDER-AUDIENCE READABILITY + DESKTOP MEDIA FIX
+   ===================================================================== */
+
+/* Stop low-value continuous blink effects that can make long-page scrolling stutter. */
+html body .live-badge,
+html body .live-dot,
+html body .lp-dot,
+html body .ps-off-badge,
+html body .price-note{
+  animation:none!important;
+}
+
+/* Keep important conversion highlights, but use compositor-friendly transform pulses. */
+html body .offer-strip{
+  animation:hfFastOfferPulse 1.85s ease-in-out infinite!important;
+  will-change:transform;
+}
+@keyframes hfFastOfferPulse{
+  0%,100%{transform:translateZ(0) scale(1)}
+  50%{transform:translateZ(0) scale(1.012)}
+}
+
+html body .price-strip{
+  animation:hfFastPricePulse 1.8s ease-in-out infinite!important;
+  will-change:transform;
+}
+@keyframes hfFastPricePulse{
+  0%,100%{transform:translateZ(0) scale(1)}
+  50%{transform:translateZ(0) scale(1.018)}
+}
+
+html body .cd-box{
+  animation:hfFastTimerPulse 1.65s ease-in-out infinite!important;
+  will-change:transform;
+}
+@keyframes hfFastTimerPulse{
+  0%,100%{transform:translateZ(0) scale(1)}
+  50%{transform:translateZ(0) scale(1.035)}
+}
+
+html body .sticky-offer-box{
+  animation:none!important;
+}
+html body .sticky-offer-box .order-btn{
+  animation:hfFastStickyBtn 1.55s ease-in-out infinite!important;
+  will-change:transform;
+}
+@keyframes hfFastStickyBtn{
+  0%,100%{transform:translateZ(0) scale(1)}
+  50%{transform:translateZ(0) scale(1.035)}
+}
+
+html body .button-bottom a,
+html body .btn,
+html body .cta-btn{
+  animation:hfOrderButtonPulse 1.9s ease-in-out infinite!important;
+  will-change:transform!important;
+}
+@keyframes hfOrderButtonPulse{
+  0%,100%{transform:translate3d(0,0,0) scale(1)}
+  50%{transform:translate3d(0,-2px,0) scale(1.032)}
+}
+
+html body .submit-btn{
+  animation:hfFastSubmit 1.75s ease-in-out infinite!important;
+  will-change:transform;
+}
+@keyframes hfFastSubmit{
+  0%,100%{transform:translateZ(0) scale(1)}
+  50%{transform:translateZ(0) scale(1.018)}
+}
+
+/* Shine movement via transform instead of animating left: smoother on mobile. */
+html body .button-bottom a::after,
+html body .btn::after,
+html body .cta-btn::after,
+html body .order-btn::after{
+  left:-30%!important;
+  animation:hfGpuShine 4.1s ease-in-out infinite!important;
+  will-change:transform,opacity;
+}
+@keyframes hfGpuShine{
+  0%,67%{transform:translate3d(0,0,0) skewX(-22deg);opacity:0}
+  72%{opacity:.85}
+  91%,100%{transform:translate3d(720%,0,0) skewX(-22deg);opacity:0}
+}
+html body .submit-btn::before{
+  left:-38%!important;
+  animation:hfGpuSubmitShine 4s ease-in-out infinite!important;
+  will-change:transform,opacity;
+}
+@keyframes hfGpuSubmitShine{
+  0%,64%{transform:translate3d(0,0,0) skewX(-20deg);opacity:0}
+  70%{opacity:.7}
+  92%,100%{transform:translate3d(520%,0,0) skewX(-20deg);opacity:0}
+}
+
+/* ===== READABILITY FOR OLDER AUDIENCE ===== */
+html body{
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+html body .channel-name-sub{font-size:12px!important;line-height:1.25!important;}
+html body .live-text{font-size:13px!important;}
+html body .nav-clock{font-size:12px!important;}
+html body .breaking-label{font-size:13px!important;}
+html body .ticker-item{font-size:14px!important;}
+html body .hero-video-label{font-size:15px!important;}
+html body .hero-video-bottom{font-size:14px!important;}
+html body .offer-left{font-size:15px!important;line-height:1.35!important;}
+html body .offer-price{font-size:18px!important;}
+html body .timer{font-size:15px!important;}
+html body .order-btn{font-size:16px!important;}
+
+html body .rvc-sub{font-size:15px!important;}
+html body .rvc-body p{font-size:16px;line-height:1.7!important;}
+html body .rvc-tag{font-size:14px!important;}
+html body .result-proof-box h3{font-size:18px!important;}
+html body .rbar-label{font-size:16px!important;}
+html body .rbar-pct{font-size:16px!important;}
+
+html body .cd-prod-name{font-size:14px!important;}
+html body .cd-rating-num{font-size:12px!important;}
+html body .cd-oil-badge{font-size:12px!important;}
+html body .cd-label{font-size:14px!important;max-width:118px!important;}
+html body .cd-unit-label{font-size:11px!important;}
+html body .stock-label,
+html body .location-proof{font-size:15px!important;}
+html body .ps-step{font-size:13px!important;}
+html body .ps-save,
+html body .ps-cod{font-size:14px!important;}
+html body .price-note{font-size:15px!important;opacity:1!important;}
+html body #orderForm2 .field-label{font-size:17px!important;}
+html body #orderForm2 .field-status{font-size:14px!important;}
+html body #orderForm2 .field-inp::placeholder{font-size:17px!important;}
+
+html body .rv-header p{font-size:15px!important;}
+html body .ts-item{font-size:14px!important;}
+html body .rv-big-label{font-size:14px!important;}
+html body .rb-label{font-size:14px!important;}
+html body .rb-count{font-size:12px!important;}
+html body .rv-stat-lbl{font-size:14px!important;}
+html body .rv-cbadge{font-size:11px!important;}
+html body .rv-text{font-size:16px!important;line-height:1.7!important;}
+html body .rv-tg{font-size:12px!important;}
+html body .rv-helpful-row,
+html body .rv-helpful-btn{font-size:15px!important;}
+html body .rv-wa-label{font-size:16px!important;}
+html body .rv-wa-bubble{font-size:14px!important;line-height:1.65!important;}
+html body .rv-wa-time{font-size:14px!important;}
+html body .rv-stat-small{font-size:14px!important;}
+
+html body .herb-text{font-size:16px!important;line-height:1.65!important;}
+html body .benefit{font-size:17px!important;}
+html body .ba3-desc{font-size:17px!important;line-height:1.6!important;}
+
+/* Sticky CTA: remove all underline states. */
+html body .sticky-offer-box .order-btn,
+html body .sticky-offer-box .order-btn:hover,
+html body .sticky-offer-box .order-btn:focus,
+html body .sticky-offer-box .order-btn:active,
+html body .sticky-offer-box .order-btn:visited{
+  text-decoration:none!important;
+  text-decoration-line:none!important;
+  border-bottom-style:none!important;
+}
+
+/* ===== DESKTOP IMAGE WIDTH CONSISTENCY ===== */
+@media(min-width:769px){
+  /* Desktop shell: keep the whole landing centered and prevent Bootstrap offset/column drift. */
+  html body .main-page-shell{
+    width:100%!important;
+    max-width:1120px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    padding-left:22px!important;
+    padding-right:22px!important;
+  }
+  html body .main-page-shell>.row{
+    display:block!important;
+    margin-left:0!important;
+    margin-right:0!important;
+  }
+  html body .main-page-shell>.row>.col-lg-9{
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    flex:0 0 100%!important;
+    margin-left:0!important;
+    padding-left:0!important;
+    padding-right:0!important;
+  }
+  html body .main-page-shell .premium-box{
+    width:min(100%,940px)!important;
+    max-width:940px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  html body .main-page-shell .button-bottom{
+    width:min(100%,940px)!important;
+    max-width:940px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  html body .top-hero-box{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    align-items:center!important;
+    gap:26px!important;
+  }
+  html body .top-hero-box>[class*="col-"]{
+    width:100%!important;
+    max-width:100%!important;
+    flex:none!important;
+    padding-left:0!important;
+    padding-right:0!important;
+  }
+  html body .top-hero-box .premium-text{
+    margin:0!important;
+    font-size:20px!important;
+    line-height:1.8!important;
+  }
+  /* Standalone content images get a consistent readable width instead of stretching edge-to-edge. */
+  html body .main-page-shell .premium-box > img,
+  html body .main-page-shell .premium-box > a > img,
+  html body .main-page-shell img.product-img,
+  html body .main-page-shell img.rounded.mx-auto.d-block.img-fluid{
+    display:block!important;
+    float:none!important;
+    width:min(100%,720px)!important;
+    max-width:720px!important;
+    height:auto!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+
+  /* Images inside designed columns/cards still fill only their own column/card. */
+  html body .main-page-shell .premium-box .row img.premium-img,
+  html body .result-image img,
+  html body .herb-card img,
+  html body .ba3-gif,
+  html body .rv-card img,
+  html body .rvc-avatar img,
+  html body .rv-avatar-circle img,
+  html body .cd-product-img{
+    max-width:100%!important;
+  }
+}
+
+/* Mobile readability without making the layout cramped. */
+@media(max-width:768px){
+  html body .premium-text,
+  html body .intro{font-size:18px!important;line-height:1.72!important;}
+  html body .benefits li{font-size:17px!important;line-height:1.6!important;}
+  html body .herb-name{font-size:17px!important;}
+  html body .herb-text{font-size:15px!important;line-height:1.6!important;}
+  html body .benefit{font-size:16px!important;}
+  html body .ba3-label{font-size:16px!important;}
+  html body .ba3-desc{font-size:16px!important;line-height:1.55!important;}
+  html body .rv-text{font-size:16px!important;}
+  html body .sticky-offer-box{padding:9px 8px!important;gap:7px!important;}
+  html body .sticky-offer-box .offer-left{font-size:14px!important;}
+  html body .sticky-offer-box .offer-price{font-size:16px!important;}
+  html body .sticky-offer-box .timer{font-size:14px!important;}
+  html body .sticky-offer-box .order-btn{font-size:15px!important;padding:10px 13px!important;}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html body .offer-strip,
+  html body .price-strip,
+  html body .cd-box,
+  html body .sticky-offer-box .order-btn,
+  html body .button-bottom a,
+  html body .btn,
+  html body .cta-btn,
+  html body .submit-btn,
+  html body .button-bottom a::after,
+  html body .btn::after,
+  html body .cta-btn::after,
+  html body .order-btn::after,
+  html body .submit-btn::before{animation:none!important;}
+}
+
+
+/* ===== DOCTOR GIF SHOWCASE — HERO FOLLOW-UP ===== */
+.doctor-showcase-box{
+  padding:18px!important;
+}
+.doctor-showcase-title{
+  margin:0 0 16px!important;
+  text-align:center;
+  font-family:'Baloo 2','Noto Sans Devanagari',sans-serif;
+  font-size:27px;
+  line-height:1.35;
+  font-weight:900;
+  color:#0A3426;
+}
+.doctor-showcase-title::after{
+  content:"";
+  display:block;
+  width:96px;
+  height:3px;
+  margin:10px auto 0;
+  border-radius:99px;
+  background:linear-gradient(90deg,transparent,#D4AA3A,transparent);
+}
+.doctor-gif-stack{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  width:100%;
+}
+.doctor-gif-card{
+  width:100%;
+  max-width:820px;
+  margin:0 auto;
+  overflow:hidden;
+  border:1.5px solid #D8B44A;
+  border-radius:18px;
+  background:#FFFEF8;
+  box-shadow:0 8px 20px rgba(10,52,38,.10);
+}
+.doctor-gif-name{
+  margin:0;
+  padding:11px 14px 9px;
+  text-align:center;
+  font-family:'Baloo 2','Noto Sans Devanagari',sans-serif;
+  font-size:23px;
+  line-height:1.25;
+  font-weight:900;
+  color:#FFF8DF;
+  background:linear-gradient(135deg,#0A3426 0%,#145A3D 58%,#0B3E2B 100%);
+  border-bottom:2px solid #D4AA3A;
+}
+.doctor-gif-media{
+  width:100%;
+  height:auto;
+  display:block;
+  object-fit:contain;
+  background:#fff;
+}
+.doctor-gif-desc{
+  margin:0;
+  padding:13px 16px 15px;
+  text-align:center;
+  font-size:17px;
+  line-height:1.7;
+  font-weight:600;
+  color:#29473B;
+  background:linear-gradient(180deg,#FFFDF6 0%,#F5F8EF 100%);
+}
+@media(max-width:768px){
+  .doctor-showcase-box{
+    padding:11px!important;
+  }
+  .doctor-showcase-title{
+    font-size:22px;
+    margin-bottom:12px!important;
+  }
+  .doctor-gif-stack{
+    gap:14px;
+  }
+  .doctor-gif-card{
+    border-radius:14px;
+  }
+  .doctor-gif-name{
+    font-size:20px;
+    padding:9px 10px 8px;
+  }
+  .doctor-gif-desc{
+    font-size:16px;
+    line-height:1.65;
+    padding:11px 12px 13px;
+  }
+}
+
+
+
+/* ===== FINAL MOBILE FORM + UNIFORM SECTION SPACING + REVIEW DEFER ===== */
+/* Exact field rhythm: old external styles cannot create giant gaps between inputs. */
+html body #orderForm2{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:12px!important;
+  margin:0!important;
+  padding:0!important;
+}
+html body #orderForm2 .field-group{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:5px!important;
+  margin:0!important;
+  padding:0!important;
+}
+html body #orderForm2 .field-label,
+html body #orderForm2 .field-wrap,
+html body #orderForm2 .field-inp{
+  margin:0!important;
+}
+html body #orderForm2 .field-inp{
+  min-height:58px!important;
+  padding:14px 42px 14px 50px!important;
+  line-height:1.3!important;
+}
+html body .form-fields{padding:12px 12px 5px!important;}
+html body .submit-area{padding:5px 12px 12px!important;}
+
+/* One predictable gap around every gold separator. Empty spacer <p> tags were removed from HTML. */
+html body .hf-section-divider{
+  width:min(430px,82%)!important;
+  height:24px!important;
+  margin:10px auto!important;
+}
+html body .hf-section-divider.form-order-divider{
+  margin-top:8px!important;
+  margin-bottom:20px!important;
+}
+html body .premium-box{
+  margin-top:18px!important;
+  margin-bottom:18px!important;
+}
+
+/* "एक गोली..." now uses the same real premium card system as the other sections. */
+html body .single-dose-box{text-align:center!important;}
+html body .single-dose-media{
+  display:block!important;
+  width:min(100%,680px)!important;
+  height:auto!important;
+  margin:0 auto 12px!important;
+  border-radius:14px!important;
+}
+html body .single-dose-text{
+  margin:8px 0 0!important;
+  text-align:left!important;
+  font-size:19px!important;
+}
+
+/* Reviews 7+ have no image src initially and do not participate in layout until requested. */
+html body .rv-grid > .rv-card.rv-deferred{display:none!important;}
+html body .rv-load-more.rv-load-done{opacity:.75;cursor:default;box-shadow:none!important;}
+
+/* Reduce non-essential continuous painting while keeping the important offer/timer/submit emphasis. */
+html body .live-badge,
+html body .live-dot,
+html body .loc-strip,
+html body .lp-dot{animation:none!important;}
+html body .rv-card,
+html body .herb-card{transition:none!important;}
+
+/* Compact credibility graphics immediately above the form. */
+html body .preform-credibility-strip{
+  width:min(520px,94%);
+  margin:7px auto 4px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  min-height:0;
+}
+html body .preform-credibility-img{
+  display:block!important;
+  width:auto!important;
+  max-width:min(46%,210px)!important;
+  max-height:72px!important;
+  height:auto!important;
+  object-fit:contain!important;
+  margin:0!important;
+}
+
+/* Review starts as a clearly separated premium block after the form. */
+html body .review-section-divider{
+  margin-top:13px!important;
+  margin-bottom:12px!important;
+}
+html body .rv-section{padding-top:0!important;}
+html body .review-intro-box{
+  position:relative;
+  margin:0 0 14px;
+  padding:16px 14px 12px;
+  border:2px solid #D4AA3A;
+  border-radius:18px;
+  background:linear-gradient(180deg,#FFFDF5 0%,#F3F8EE 100%);
+  box-shadow:0 7px 18px rgba(10,52,38,.10);
+  text-align:center;
+}
+html body .review-intro-box .rv-header{margin:0 0 10px!important;}
+html body .review-intro-box .rv-header h2{
+  margin:0 0 4px!important;
+  color:#0A3426!important;
+  font-size:23px!important;
+  line-height:1.3!important;
+}
+html body .review-intro-box .rv-header p{
+  margin:0!important;
+  color:#455A50!important;
+  font-size:16px!important;
+  line-height:1.5!important;
+}
+html body .review-intro-box .trust-strip{
+  margin:0!important;
+  border-color:#E1C66D!important;
+  background:#FFF9E8!important;
+}
+html body .review-down-arrow{
+  width:38px;
+  height:38px;
+  margin:10px auto -4px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg,#F4D96F,#C89724);
+  color:#0A3426;
+  border:1px solid #FFF0AE;
+  box-shadow:0 4px 10px rgba(117,83,13,.18);
+  font-size:25px;
+  line-height:1;
+  font-weight:900;
+}
+
+@media(max-width:768px){
+  html body .preform-credibility-strip{
+    width:92%;
+    margin:5px auto 2px;
+    gap:8px;
+  }
+  html body .preform-credibility-img{
+    max-width:47%!important;
+    max-height:58px!important;
+  }
+  html body .review-section-divider{
+    margin-top:11px!important;
+    margin-bottom:10px!important;
+  }
+  html body .review-intro-box{
+    margin:0 2px 12px;
+    padding:13px 10px 10px;
+    border-radius:16px;
+  }
+  html body .review-intro-box .rv-header h2{font-size:21px!important;}
+  html body .review-intro-box .rv-header p{font-size:15px!important;}
+  html body .review-down-arrow{width:34px;height:34px;font-size:22px;margin-top:9px;}
+  html body .premium-box{
+    margin:14px 8px!important;
+    padding:11px!important;
+  }
+  html body .hf-section-divider{
+    width:78%!important;
+    height:22px!important;
+    margin:8px auto!important;
+  }
+  html body .hf-section-divider.form-order-divider{
+    margin-top:7px!important;
+    margin-bottom:18px!important;
+  }
+  html body #orderForm2{gap:11px!important;}
+  html body #orderForm2 .field-group{gap:5px!important;}
+  html body #orderForm2 .field-inp{
+    min-height:56px!important;
+    padding:13px 40px 13px 48px!important;
+    font-size:18px!important;
+  }
+  html body #orderForm2 .field-ico{left:12px!important;font-size:20px!important;}
+  html body .form-fields{padding:11px 12px 4px!important;}
+  html body .submit-area{padding:4px 12px 12px!important;}
+  html body .single-dose-text{font-size:18px!important;line-height:1.65!important;}
+}
+
+
+
+/* ===== SAFE ANTI-COPY / MEDIA-SAVE DETERRENCE =====
+   Deterrence only: browser-delivered assets can never be made 100% unsaveable.
+   Form controls remain selectable/typeable.
+   =================================================== */
+html,body{
+  -webkit-touch-callout:none;
+}
+body,
+body *:not(input):not(textarea):not(select):not(option){
+  -webkit-user-select:none;
+  user-select:none;
+}
+input,textarea,select,option{
+  -webkit-user-select:text!important;
+  user-select:text!important;
+  -webkit-touch-callout:default!important;
+}
+img,video,canvas,svg{
+  -webkit-user-drag:none;
+  user-drag:none;
+  -webkit-touch-callout:none;
+}
+@media print{
+  body{display:none!important;}
+}
+</style>
+<style id="hf-review-safe-v4">
+/* SAFE REVIEW IMAGE FIX: existing review logic/layout retained; only visibility/readability improved. */
+.rv-result-img,.rv-ba-img{
+  width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  display:block!important;
+  background:#f8f4ea!important;
+}
+.rv-photo-pair>div{min-width:0!important;background:#f8f4ea!important;}
+@media(max-width:560px){
+  .rv-grid{grid-template-columns:1fr!important;gap:12px!important;}
+  .rv-card,.rv-card.rv-full{grid-column:1/-1!important;width:100%!important;}
+  .rv-result-img,.rv-ba-img{height:auto!important;max-height:none!important;object-fit:contain!important;}
+  .rv-body{padding:10px 11px 12px!important;}
+  .rv-text{font-size:14px!important;line-height:1.6!important;}
+  .rv-card-header{padding:8px 9px!important;}
+}
+</style>
+<style id="kohinoor-product-update">
+/* Kohinoor Advanced Plus product identity update */
+.doctor-showcase-box,
+.ba3-section,
+.before-after-section,
+.result-proof-box,
+.review-video-card { display:none!important; }
+.kohinoor-note{max-width:900px;margin:18px auto;padding:14px 18px;background:#fff8e6;border:1px solid #d6aa32;border-radius:12px;color:#3b2b08;font-size:14px;line-height:1.65;text-align:center}
+</style>
+</head>
+<body>
+<!-- ===== STICKY NAVBAR ===== -->
+<nav class="news-navbar">
+<div class="navbar-top">
+<div class="channel-logo-box">HEALTH<br/>NEWS</div>
+<div style="display:flex;flex-direction:column;gap:1px">
+<div class="channel-name-main">SWASTHYA SAMACHAR</div>
+<div class="channel-name-sub">National Health Authority · Government of India</div>
+</div>
+<div class="live-badge"><div class="live-dot"></div><div class="live-text">LIVE</div></div>
+<div class="nav-clock" id="navClock">12:21:48</div>
+</div>
+<div class="breaking-strip">
+<div class="breaking-label">⚡ ब्रेकिंग</div>
+<div class="ticker-wrapper">
+<div class="ticker-track">
+<span class="ticker-item">Kohinoor Advanced Plus ने 97% पुरुषों की मर्दानगी वापस लाई — वैज्ञानिक रूप से सिद्ध</span><span class="ticker-sep">|</span>
+<span class="ticker-item">केवल 12 दिनों में लिंग 8-9 सेमी तक बढ़ाने का सरकारी समर्थित फॉर्मूला</span><span class="ticker-sep">|</span>
+<span class="ticker-item">स्तंभन दोष और शीघ्रपतन से परेशान लाखों पुरुषों को मिली नई उम्मीद</span><span class="ticker-sep">|</span>
+<span class="ticker-item"><span class="hf-price-show-only">₹2250 की जगह ₹2250 — </span><span class="hf-no-price-only hf-off-badge"></span><span class="hf-no-price-only"> — </span>30 Capsules — Cash on Delivery</span><span class="ticker-sep">|</span>
+<span class="ticker-item">प्राकृतिक जड़ी-बूटियों से बना Kohinoor Advanced Plus Capsule + Oil FREE</span><span class="ticker-sep">|</span>
+<span class="ticker-item">देश के कोने-कोने से हजारों पुरुषों ने बदली अपनी जिंदगी — अब आपकी बारी</span><span class="ticker-sep">|</span>
+<!-- duplicate for seamless -->
+<span class="ticker-item">Kohinoor Advanced Plus ने 97% पुरुषों की मर्दानगी वापस लाई — वैज्ञानिक रूप से सिद्ध</span><span class="ticker-sep">|</span>
+<span class="ticker-item">केवल 12 दिनों में लिंग 8-9 सेमी तक बढ़ाने का सरकारी समर्थित फॉर्मूला</span><span class="ticker-sep">|</span>
+<span class="ticker-item">स्तंभन दोष और शीघ्रपतन से परेशान लाखों पुरुषों को मिली नई उम्मीद</span><span class="ticker-sep">|</span>
+<span class="ticker-item"><span class="hf-price-show-only">₹2250 की जगह ₹2250 — </span><span class="hf-no-price-only hf-off-badge"></span><span class="hf-no-price-only"> — </span>30 Capsules — Cash on Delivery</span><span class="ticker-sep">|</span>
+<span class="ticker-item">प्राकृतिक जड़ी-बूटियों से बना Kohinoor Advanced Plus Capsule + Oil FREE</span><span class="ticker-sep">|</span>
+<span class="ticker-item">देश के कोने-कोने से हजारों पुरुषों ने बदली अपनी जिंदगी — अब आपकी बारी</span><span class="ticker-sep">|</span>
+</div>
+</div>
+</div>
+</nav>
+<!-- ===== MAIN CONTENT ===== -->
+<div class="container pt-2 main-page-shell">
+<div class="row">
+<div class="col-lg-9 offset-md-1">
+<div class="mb-2">
+<span class="badge badge-info" id="currentDate">Tuesday | 15.12.2026</span>
+</div>
+<script>
+const today = new Date();
+
+const days = [
+"Sunday",
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday",
+"Friday",
+"Saturday"
+];
+
+const dayName = days[today.getDay()];
+const day = String(today.getDate()).padStart(2, '0');
+const month = String(today.getMonth() + 1).padStart(2, '0');
+const year = today.getFullYear();
+
+document.getElementById("currentDate").innerHTML =
+`${dayName} | ${day}.${month}.${year}`;
+</script>
+<h2 class="md-5 mb-3"><b>Kohinoor Advanced Plus Gold — पुरुषों की हेल्थ के लिए 30 कैप्सूल</b></h2>
+<div class="offer-strip">
+🔥 आज का विशेष ऑफर 🔥<br/>
+<span>कैप्सूल खरीदें और मसाज ऑयल बिल्कुल FREE पाएं</span>
+</div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box top-hero-box">
+<div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+<img alt="" class="rounded mx-auto d-block img-fluid shadow" decoding="async" draggable="false" fetchpriority="high" loading="eager" src="images/ramdev1.webp"/>
+</div>
+<div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+<p class="premium-text">NutraShop Kohinoor Advanced Plus Gold के पैक पर दी गई जानकारी ध्यान से पढ़ें। इस्तेमाल से पहले पैक के निर्देश और सामग्री की जाँच करें।</p>
+</div>
+</div>
+<!--product benifits ===== -->
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box feature-explain-box">
+<section class="result-section">
+<div class="result-card">
+<div class="result-content">
+<h2>
+जानिए Kohinoor Advanced Plus Capsule की
+<span>मुख्य विशेषताएँ</span>
+</h2>
+<div class="result-image">
+<img alt="Kohinoor Advanced Plus Capsule" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/kohinoor-product.webp"/>
+</div>
+<ul class="benefits">
+<li>✔ पैक पर “Men’s Health” श्रेणी में प्रस्तुत किया गया है</li>
+<li>✔ पैक पर “Boost Sex Drive” और “Increase Desire” लिखा है — ये निर्माता के लेबल दावे हैं, गारंटीकृत परिणाम नहीं</li>
+<li>✔ पैक पर “Improves Muscle Strength” का दावा दिया गया है; परिणाम व्यक्ति के अनुसार अलग हो सकते हैं</li>
+<li>✔ पैक पर “Increases Male Performance” लिखा है; किसी बीमारी के इलाज का विकल्प नहीं</li>
+<li>✔ एक बोतल में 30 कैप्सूल हैं। सेवन की मात्रा के लिए पैक पर दिए निर्देशों का पालन करें</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box doctor-showcase-box">
+<h2 class="doctor-showcase-title">उत्पाद की जानकारी</h2>
+<div class="doctor-gif-stack">
+
+
+</div>
+</div>
+<!--product benifits ===== -->
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box feature-explain-box">
+<h2 class="premium-title feature-explain-title">Kohinoor Advanced Plus Gold</h2>
+
+</div>
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title">नीचे दिए गए वीडियो में देखें कोहिनूर एडवांस्ड प्लस मेडिसिन कैसे और क्या काम करता है आवाज सुनें के लिए बटन दबाएँ 👇</h2>
+<!-- VIDEO horsefire REVIEW 1 -->
+
+</div>
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title">नीचे दिए गए कुछ ऐसे ग्राहक हैं जो कोहिनूर एडवांस्ड प्लस मेडिसिन का उपयोग करने के बाद अपना परिणाम का फीडबैक वीडियो के माध्यम से दे रहे हैं आप जरूर देखेें </h2>
+<!-- VIDEO REVIEW 1 -->
+<h2 class="premium-title">ग्राहक का वीडियो 1 👇</h2>
+<div class="review-video-card">
+<div class="rvc-header">
+<div class="rvc-avatar"><img alt="Rajkumar" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ava1.webp"/></div>
+<div><div class="rvc-name">Rajkumar Gupta - Kolkata</div><div class="rvc-sub">Kohinoor Advanced Plus: 3 हफ्ते इस्तेमाल किया</div></div>
+<div class="rvc-verified">✓ Verified</div>
+</div>
+<div class="rvc-video-wrap">
+<video data-src="./media/review1.mp4" draggable="false" id="customerVideo1" loop="" muted="" playsinline="" poster="images/review1.webp" preload="none"></video>
+<button class="vsound-btn" id="customerVideo1Btn" onclick="toggleSound('customerVideo1','customerVideo1Btn')" type="button">🔇 सुनें — आवाज़ चालू करें</button>
+</div>
+<div class="rvc-body">
+<div class="rvc-stars">★★★★★</div>
+<p style="font-size:20px;">"मैंने पहले बहुत सी दवाइयाँ आज़माईं, पर कोई असर नहीं हुआ। Kohinoor Advanced Plus लेने के <strong>सिर्फ 3 हफ्तों में</strong> मेरा लिंग 7 सेमी बड़ा हो गया। पत्नी खुश है, आत्मविश्वास वापस आया। 100% नेचुरल — कोई साइड इफेक्ट नहीं!"</p>
+<div class="rvc-tags"><span class="rvc-tag">✅ 7 सेमी</span><span class="rvc-tag">⏱️ 25 मिनट</span><span class="rvc-tag">💪 Strong</span></div>
+</div>
+</div>
+</div>
+<!-- VIDEO REVIEW 2 -->
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title">ग्राहक का वीडियो 2 👇</h2>
+
+</div>
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title">ग्राहक का वीडियो 3👇</h2>
+<!-- VIDEO REVIEW 3 -->
+
+</div>
+<!-- ===== 3 BEFORE + 3 AFTER GIF COMPARISON — START ===== -->
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box ba3-section">
+<h2 class="ba3-title">उत्पाद पैक की जानकारी</h2>
+<!-- Pair 1 -->
+<div class="ba3-pair">
+<div class="ba3-card ba3-before">
+<div class="ba3-label">दवा के पहले</div>
+<video aria-label="दवा के पहले 1" autoplay="" class="ba3-gif" data-src="./Kohinoor Advanced Plus - 1999_-_files/before1.mp4" draggable="false" loop="" muted="" playsinline="" preload="none"></video>
+<div class="ba3-desc"><strong>विवरण:</strong> दवा लेने के पहले मेरा लिंग 3 इंच थाें।</div>
+</div>
+<div class="ba3-arrow">➜</div>
+<div class="ba3-card ba3-after">
+<div class="ba3-label">दवा के बाद</div>
+<video aria-label="दवा के बाद 1" autoplay="" class="ba3-gif" data-src="./Kohinoor Advanced Plus - 1999_-_files/after1.mp4" draggable="false" loop="" muted="" playsinline="" preload="none"></video>
+<div class="ba3-desc"><strong>विवरण:</strong>  दवा लेने के बाद मेरा लिंग 7 इंच हो गया  </div>
+</div>
+</div>
+<!-- Pair 2 -->
+<div class="ba3-pair">
+<div class="ba3-card ba3-before">
+<div class="ba3-label">दवा के पहले</div>
+<video aria-label="दवा के पहले 2" autoplay="" class="ba3-gif" data-src="./Kohinoor Advanced Plus - 1999_-_files/before22.mp4" draggable="false" loop="" muted="" playsinline="" preload="none"></video>
+<div class="ba3-desc"><strong>विवरण:</strong>  पहले 2 मिनट में झड़ जाता था  ।</div>
+</div>
+<div class="ba3-arrow">➜</div>
+<div class="ba3-card ba3-after">
+<div class="ba3-label">दवा के बाद</div>
+<video aria-label="दवा के बाद 2" autoplay="" class="ba3-gif" data-src="./Kohinoor Advanced Plus - 1999_-_files/after22.mp4" draggable="false" loop="" muted="" playsinline="" preload="none"></video>
+<div class="ba3-desc"><strong>विवरण:</strong> अब घंटों तक लगातार कर पता हूँ।</div>
+</div>
+</div>
+<!-- Pair 3 -->
+<div class="ba3-pair">
+<div class="ba3-card ba3-before">
+<div class="ba3-label">दवा के पहले</div>
+<video aria-label="दवा के पहले 3" autoplay="" class="ba3-gif" data-src="./Kohinoor Advanced Plus - 1999_-_files/before33.mp4" draggable="false" loop="" muted="" playsinline="" preload="none"></video>
+<div class="ba3-desc"><strong>विवरण:</strong> पहले एक बार सेक्स के बाद थक जाता था     ।</div>
+</div>
+<div class="ba3-arrow">➜</div>
+<div class="ba3-card ba3-after">
+<div class="ba3-label">दवा के बाद</div>
+<video aria-label="दवा के बाद 3" autoplay="" class="ba3-gif" data-src="./Kohinoor Advanced Plus - 1999_-_files/after33.mp4" draggable="false" loop="" muted="" playsinline="" preload="none"></video>
+<div class="ba3-desc"><strong>विवरण:</strong> अब बार बार लगातार सेक्स कर पाता हु।</div>
+</div>
+</div>
+</div>
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<!-- ===== 3 BEFORE + 3 AFTER GIF COMPARISON — END ===== -->
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title">नीचे फोटो में दिखाया गया है कि ये दवा आपके जीवन में क्या बदलाव लाती है👇</h2>
+<section class="herbal-section">
+<h2 class="herbal-title">
+<span>उत्पाद की सामग्री और निर्माता संबंधी विवरण के लिए पैक का लेबल देखें</span>
+</h2>
+<div class="herbal-grid">
+<div class="herb-card">
+<img decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/gokshru.jpg"/>
+<div class="herb-content">
+<div class="herb-name">
+
+🌿 गोखरू
+
+</div>
+<div class="herb-text">
+<p style="font-size:14px;">पैक पर दिए गए विवरण को पढ़ें</p>
+</div>
+</div>
+</div>
+<div class="herb-card">
+<img decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/kaunch-beej-1.jpg"/>
+<div class="herb-content">
+<div class="herb-name">
+
+🌿 कौंच बीज
+
+</div>
+<div class="herb-text">
+<p style="font-size:14px;">उत्पाद विवरण: Men’s Health</p>
+</div>
+</div>
+</div>
+<div class="herb-card">
+<img decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ashwagandha-1.jpg"/>
+<div class="herb-content">
+<div class="herb-name">
+
+🌿 अश्वगंधा
+
+</div>
+<div class="herb-text">
+<p style="font-size:14px;">पैक पर दी गई सामग्री और सावधानियाँ जाँचें</p>
+</div>
+</div>
+</div>
+<div class="herb-card">
+<img decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/mulando-2.jpg"/>
+<div class="herb-content">
+<div class="herb-name">
+
+🌿 अफ्रीकन मुलौन्डो
+
+</div>
+<div class="herb-text">
+<p style="font-size:14px;">किसी भी स्वास्थ्य लाभ या परिणाम की गारंटी नहीं दी जाती</p>
+</div>
+</div>
+</div>
+</div>
+</section></div>
+<!-- ================= END ================= -->
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title"> नीचे फोटो में दिखाया गया है कि ये दवा आपके जीवन में क्या बदलाव लाती है👇</h2>
+<div class="result-image">
+<img alt="Kohinoor Advanced Plus Capsule" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/kohinoor-product.webp"/>
+</div>
+</div>
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title">उत्पाद से जुड़ी जरूरी जानकारी</h2>
+<div class="result-proof-box">
+<h2>उत्पाद से जुड़ी जरूरी जानकारी</h2>
+<div class="rbar-row"><div class="rbar-label"> <p style="font-size:18px;">लिंग की लंबाई में वृद्धि  </p></div><div class="rbar-track"><div class="rbar-fill" style="width:97%"></div></div><div class="rbar-pct">97%</div></div>
+<div class="rbar-row"><div class="rbar-label"> <p style="font-size:18px;">स्तंभन दोष में सुधार </p></div><div class="rbar-track"><div class="rbar-fill" style="width:95%"></div></div><div class="rbar-pct">95%</div></div>
+<div class="rbar-row"><div class="rbar-label"> <p style="font-size:18px;">संभोग अवधि में वृद्धि </p></div><div class="rbar-track"><div class="rbar-fill" style="width:94%"></div></div><div class="rbar-pct">94%</div></div>
+<div class="rbar-row"><div class="rbar-label"> <p style="font-size:18px;">टेस्टोस्टेरोन में सुधार </p></div><div class="rbar-track"><div class="rbar-fill" style="width:92%"></div></div><div class="rbar-pct">92%</div></div>
+</div>
+<img alt="" class="rounded mx-auto d-block img-fluid" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/7.gif" style="border:double"/>
+<p class="premium-text"> ये जो चार्ट और ग्राफ के माध्यम से हमने आपको दिखाया है कि ये 99 प्रतिशत काम करता है, और ये केवल मैंने नहीं कहा है ये रिसर्च भारत, अमेरिका, जर्मनी और कई अन्य देशों के द्वारा दिया गया फीडबैक है कि हॉर्सफायर की गोली सच एम इतना काम करती है और ये पूरी तरह से आयुर्वेदिक है इसका कोई साइडइफेक्ट नहीं है</p>
+</div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box single-dose-box">
+<h2 class="premium-title">कैप्सूल के उपयोग से पहले लेबल पढ़ें</h2>
+<video autoplay="" class="product-img single-dose-media" data-src="./Kohinoor Advanced Plus - 1999_-_files/2.mp4" draggable="false" loop="" muted="" playsinline="" preload="none"></video>
+<p class="premium-text single-dose-text">सेवन की मात्रा और अवधि के लिए उत्पाद पैक पर दिए निर्देशों का पालन करें।</p>
+</div>
+<div class="button-bottom pb-0"><a href="#orderForm" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});return false;"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें →</a></div>
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<h2 class="premium-title">Kohinoor Advanced Plus Gold — 30 Capsules</h2>
+<div style="text-align:center;margin:16px 0 8px">
+<img alt="NutraShop Kohinoor Advanced Plus Gold — 30 Capsules" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/kohinoor-product.webp" style="max-width:260px;width:85%;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.18);margin-bottom:12px"/>
+<div style="display:inline-block;background:#fff;border:2px solid #e5e7eb;border-radius:12px;padding:12px 18px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.08);max-width:260px;width:85%">
+<div style="font-size:16px;font-weight:700;color:#0a7c2f;margin-bottom:5px">🎁 Capsule के साथ तेल बिल्कुल FREE</div>
+<div class="hf-price-show-only" style="font-size:15px;color:#999;margin-bottom:3px">पुरानी कीमत <del style="color:#c0392b;font-weight:700">₹2,250</del></div>
+<div class="hf-price-show-only" style="font-size:26px;font-weight:800;color:#0a7c2f;line-height:1.2">₹2250</div>
+<div style="display:inline-block;background:#c0392b;color:#fff;font-size:16px;font-weight:700;padding:3px 10px;border-radius:99px;margin-top:5px"><span class="hf-price-show-only"></span><span class="hf-no-price-only"></span></div>
+<div style="margin-top:7px;font-size:15px;color:#e65100;font-weight:600">💰 Cash on Delivery उपलब्ध</div>
+</div>
+</div>
+</div>
+<div aria-label="Product credibility" class="preform-credibility-strip">
+<img alt="" class="preform-credibility-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="./Kohinoor Advanced Plus - 1999_-_files/Group1208.webp"/>
+<img alt="" class="preform-credibility-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="./Kohinoor Advanced Plus - 1999_-_files/made in Germany.png"/>
+</div>
+<div aria-hidden="true" class="hf-section-divider form-order-divider"><span>◆</span></div>
+<!-- ===== ORDER FORM ===== -->
+<div class="order-wrapper" id="formTop">
+<div class="form-card" id="orderForm">
+<div class="fc-header"><h2>🛒 अभी ऑर्डर करें</h2></div>
+<div class="countdown-section">
+<div class="cd-left">
+<img alt="NutraShop Kohinoor Advanced Plus Gold — 30 Capsules" class="cd-product-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/kohinoor-product.webp"/>
+<div class="cd-info-box">
+<div class="cd-prod-name">कोहिनूर एडवांस्ड प्लस<br/>कैप्सूल के साथ<br/> ऑयल-फ्री</div>
+<div class="cd-rating">
+<span class="cd-stars">★★★★★</span>
+<span class="cd-rating-num">4.8</span>
+</div>
+<div class="cd-oil-badge">🎁 ऑयल-फ्री</div>
+</div>
+</div>
+<div class="cd-right">
+<div class="cd-label">⏰ ऑफ़र खत्म होने में बचा समय:👇</div>
+<div class="cd-blocks">
+<div class="cd-unit"><div class="cd-box" id="cdM">10</div><div class="cd-unit-label">मिनट</div></div>
+<div class="cd-colon">:</div>
+<div class="cd-unit"><div class="cd-box" id="cdS">00</div><div class="cd-unit-label">सेकंड</div></div>
+</div>
+</div>
+</div>
+<div class="price-strip">
+<div class="price-top">
+<span class="ps-old hf-price-show-only">₹2250</span>
+<span class="ps-new hf-price-show-only">₹2250</span>
+<span class="ps-off-badge"><span class="hf-price-show-only"></span><span class="hf-no-price-only"></span></span>
+</div>
+<div class="price-note">⏰ आज का ऑफर • Limited Stock</div>
+</div>
+<div class="info-row">
+<div class="stock-strip">
+<div class="stock-label">⚡ <span id="stockNum">केवल 17</span> पैकेट बचे हैं।</div>
+<div class="stock-track"><div class="stock-fill"></div></div>
+</div>
+<div class="location-proof">
+<div class="lp-dot"></div>
+<span id="locationProofText">📍 आज <strong>सैकड़ों</strong> लोगों ने ऑर्डर किया</span>
+</div>
+</div>
+<div class="form-fields">
+<form id="orderForm2" novalidate="">
+<input name="product_id" type="hidden" value="Kohinoor Advanced Plus Capscule"/>
+<input id="ipField" name="ip" type="hidden"/>
+<input id="cityField" name="city" type="hidden"/>
+<input id="stateField" name="state" type="hidden"/>
+<div class="field-group">
+<div class="field-label"><span>👤 अपना नाम लिखें</span><span class="field-status" id="nameStatus"></span></div>
+<div class="field-wrap">
+<span class="field-ico">✏️</span>
+<input autocapitalize="off" autocomplete="new-password" autocorrect="off" class="field-inp" id="name" maxlength="20" minlength="2" name="customer_name_x91" placeholder="अपना पूरा नाम डालिए" required="" type="text"/>
+<span class="field-tick" id="nameTick">✅</span>
+</div>
+</div>
+<div class="field-group">
+<div class="field-label"><span>📱 मोबाइल नंबर लिखें</span><span class="field-status" id="phoneStatus"></span></div>
+<div class="field-wrap">
+<span class="field-ico">📞</span>
+<input autocapitalize="off" autocomplete="new-password" autocorrect="off" class="field-inp" id="phone" inputmode="numeric" name="contact_number_x92" placeholder="अपना चालू मोबाइल नंबर डालें" required="" type="tel"/>
+<span class="field-tick" id="phoneTick">✅</span>
+</div>
+</div>
+</form>
+</div>
+<div class="submit-area">
+<button class="submit-btn" form="orderForm2" id="submitButton" type="submit">
+<span class="btn-main">ऑर्डर कन्फर्म करो — दबाएं</span>
+</button>
+</div>
+</div>
+</div>
+<!-- =====================================================
+REVIEW SECTION — REAL IMAGES + 18 COMMENTS
+===================================================== -->
+<div aria-hidden="true" class="hf-section-divider review-section-divider"><span>◆</span></div>
+<div class="rv-section">
+<div class="review-intro-box">
+<div class="rv-header">
+<h2>📦 उत्पाद विवरण</h2>
+<p>NutraShop Kohinoor Advanced Plus Gold</p>
+</div>
+<div class="trust-strip">
+<div class="ts-item">✅ 1,248+ Verified</div>
+<div class="ts-item">⭐ 4.8/5 Rating</div>
+<div class="ts-item">🛡️ Real Customers</div>
+<div class="ts-item">📦 COD Available</div>
+</div>
+<div aria-hidden="true" class="review-down-arrow">↓</div>
+</div>
+<div class="rv-grid">
+<!-- ====== CARD 1 — FULL WIDTH — Before/After with real images ====== -->
+<div class="rv-card rv-full">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Suresh" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ava1.webp"/></div>
+<div class="rv-name-block">
+<div class="rv-cname">Suresh Yadav — Lucknow, UP</div>
+<div class="rv-cloc">⏱️ 3 हफ्ते पहले · 1 Course पूरा</div>
+</div>
+<div class="rv-cbadge">✓ Verified</div>
+</div>
+<!-- BEFORE / AFTER REAL IMAGES -->
+<div class="rv-photo-pair">
+<div>
+<img alt="Before" class="rv-ba-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/before.webp"/>
+<div class="rv-ba-label rv-ba-before">📦 पहले (Before)</div>
+</div>
+<div>
+<img alt="After" class="rv-ba-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/after.webp"/>
+<div class="rv-ba-label rv-ba-after">✅ 21 दिन बाद (After)</div>
+</div>
+</div>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">3 हफ्ते</div></div>
+<div class="rv-text">"पहले बहुत शर्मिंदगी होती थी। <strong>3 हफ्ते में 8 सेमी का फर्क</strong> आया! टाइमिंग 2 मिनट से 25 मिनट हो गई। पत्नी बहुत खुश है। COD था इसलिए डरा भी नहीं।"</div>
+<div class="rv-taglist"><span class="rv-tg">✅ 8 सेमी</span><span class="rv-tg">⏱️ 25 मिनट</span><span class="rv-tg">💰 COD</span></div>
+<div class="rv-helpful-row">👍 342 Helpful <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 2 ====== -->
+<div class="rv-card">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Ajay" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ava2.webp"/></div>
+<div class="rv-name-block"><div class="rv-cname">Ajay Mishra</div><div class="rv-cloc">Varanasi · 5 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/coms1.webp"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">2 हफ्ते</div></div>
+<div class="rv-text">"<strong>14 दिन 2 इंच बढ़ा है लिंग, और टाइमिंग 15 मिनट हो गया है बहुत अच्छा प्रोडक्ट हैसर</strong> दिखा। इरेक्शन मजबूत हुआ। COD था risk नहीं।"</div>
+<div class="rv-taglist"><span class="rv-tg">💪 Strong</span><span class="rv-tg">⚡ Fast</span></div>
+<div class="rv-helpful-row">👍 187 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 3 ====== -->
+<div class="rv-card">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Ramesh" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ava3.webp"/></div>
+<div class="rv-name-block"><div class="rv-cname">Ramesh Chauhan</div><div class="rv-cloc">Jaipur · 1 हफ्ते पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/coms2.webp"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">1 महीना</div></div>
+<div class="rv-text">"उम्र 52 — सोचता था अब क्या हो पहले से 1 इंच मोटा हो गया और टाइमिंग 20 मिनट हो गई और 4 इंच और लंबा हो गयागा। <strong>1 महीने में जिंदगी बदल गई।</strong> Oil भी FREE मिला!"</div>
+<div class="rv-taglist"><span class="rv-tg">✅ 7 सेमी</span><span class="rv-tg">🎁 Free Oil</span></div>
+<div class="rv-helpful-row">👍 214 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 4 ====== -->
+<div class="rv-card">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Deepak" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ava4.webp"/></div>
+<div class="rv-name-block"><div class="rv-cname">Juhi narayan </div><div class="rv-cloc">Agra · 2 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/coms3.webp"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">10 दिन</div></div>
+<div class="rv-text">"<strong>10 दिन में फर्क</strong> मेरे पति और मेरे बीच सेक्स संबंध लगभग बंद हो गए थे, क्योंकि उनका लिंग बहुत छोटा था। पर जैसे ही मुझे Horse fire capsule के बारे में पता चला, मैंने तुरंत उसे अपने पति के लिए मँगा लिया। और एक हफ्ते बाद ही हमारे बीच ज़ोरदार सेक्स शुरू हो गया! हमने ऐसे सेक्स किया जैसे यह हमारा पहली बार हो!"</div>
+<div class="rv-taglist"><span class="rv-tg">🚀 Fast</span><span class="rv-tg">🔒 Private</span></div>
+<div class="rv-helpful-row">👍 98 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 5 ====== -->
+<div class="rv-card">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Mahesh" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ava5.webp"/></div>
+<div class="rv-name-block"><div class="rv-cname">Mahesh Patel</div><div class="rv-cloc">Surat · 4 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/coms4.webp"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">3 हफ्ते</div></div>
+<div class="rv-text">"पूरी तरह नेचुरल। <strong>कोई Side Effect नहीं।</strong> मैं लगातार 2 घंटे तक चुदाई कर सकता हूँ और यह ढीला नहीं होता! दोस्तों, मैं आप सभी को सलाह देता हूँ कि अपने लिंग को Kohinoor Advanced Plus की मदद से बड़ा करें"</div>
+<div class="rv-taglist"><span class="rv-tg">🌿 Natural</span><span class="rv-tg">✅ Safe</span></div>
+<div class="rv-helpful-row">👍 156 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 6 — WhatsApp proof FULL WIDTH ====== -->
+<div class="rv-card rv-full">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Vikram" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/ava6.webp"/></div>
+<div class="rv-name-block"><div class="rv-cname">Vikram Singh — Delhi NCR</div><div class="rv-cloc">⏱️ 1 हफ्ते पहले · Verified Purchase</div></div>
+<div class="rv-cbadge">✓ Top Review</div>
+</div>
+<div class="rv-wa-box">
+<div class="rv-wa-label">📱 WhatsApp Message (Real Customer)</div>
+<div class="rv-wa-bubble">"भाई कोहिनूर एडवांस्ड प्लस का कोर्स पूरा किया। सच में नतीजा आया. मेरी पत्नी ने खुद नोटिस किया। पहले बिल्कुल काम नहीं करता था, अब 30 मिनट आसानी से। सीओडी था इसलिए प्रयास किया, बिल्कुल सही निर्णय था 🙏"<div class="rv-wa-time">✓✓ 9:42 AM</div></div>
+</div>
+<img alt="result" class="rv-result-img" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/coms5.webp" style="height:130px"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">1 महीना</div></div>
+<div class="rv-text">"COD था इसलिए डर नहीं। <strong>9 सेमी वृद्धि और 30 मिनट timing।</strong> Genuine product है — try ज़रूर करें।"</div>
+<div class="rv-taglist"><span class="rv-tg">✅ 9 सेमी</span><span class="rv-tg">⏱️ 30 मिनट</span><span class="rv-tg">🏅 Top Review</span></div>
+<div class="rv-helpful-row">👍 521 — इस महीने का सबसे Helpful Review <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 7 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Rahul" data-src="images/ava7.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Rahul Tiwari</div><div class="rv-cloc">Patna · 6 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms6.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">2 हफ्ते</div></div>
+<div class="rv-text">"Body में <strong>energy एकदम बढ़ गई।</strong> थकान नहीं, पत्नी को भी फर्क दिखा!"</div>
+<div class="rv-taglist"><span class="rv-tg">⚡ Energy</span><span class="rv-tg">🌙 Night Power</span></div>
+<div class="rv-helpful-row">👍 89 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 8 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Sanjay" data-src="images/ava8.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Sanjay Kumar</div><div class="rv-cloc">Kanpur · 2 हफ्ते पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms7.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">1 महीना</div></div>
+<div class="rv-text">"Website पर जो likha tha <strong>wahi result mila.</strong>यह प्रोडक्ट कारगर है एक हफ्ते में मेरा लिंग 8 सेमी बढ़ गया।"</div>
+<div class="rv-taglist"><span class="rv-tg">🎯 Genuine</span><span class="rv-tg">🎁 Free Oil</span></div>
+<div class="rv-helpful-row">👍 203 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 9 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Mohan" data-src="images/ava9.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Mohan Lal Gupta</div><div class="rv-cloc">Bhopal · 3 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms8.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">3 हफ्ते</div></div>
+<div class="rv-text">"उम्र 58 साल। <strong>2 हफ्तों में मेरा लिंग 9 सेमी बढ़ गया, अब सभी लड़कियाँ मेरा पीछा करती हैं और मुझसे अपना विशालकाय औजार दिखाने का अनुरोध करती हैं</strong> Ab zyada active हूँ।"</div>
+<div class="rv-taglist"><span class="rv-tg">🏥 Safe</span><span class="rv-tg">💪 Active</span></div>
+<div class="rv-helpful-row">👍 112 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 10 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Pradeep" data-src="images/ava10.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Pradeep Yadav</div><div class="rv-cloc">Nashik · 8 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms9.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">1 महीना</div></div>
+<div class="rv-text">"<strong>Size और timing dono improve hui.</strong> Wife bol rahi hai aur product lo! 😁"</div>
+<div class="rv-taglist"><span class="rv-tg">✅ Size++</span><span class="rv-tg">⏱️ Timing++</span></div>
+<div class="rv-helpful-row">👍 178 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 11 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Ravi" data-src="images/ava11.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Ravi Shankar Singh</div><div class="rv-cloc">Allahabad · 1 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms10.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">2 हफ्ते</div></div>
+<div class="rv-text">"Packaging aur delivery bahut smooth rahi. <strong>Result 10 din mein dikhne laga.</strong> Recommend karunga."</div>
+<div class="rv-taglist"><span class="rv-tg">📦 Fast Delivery</span><span class="rv-tg">✅ Safe</span></div>
+<div class="rv-helpful-row">👍 67 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 12 — 4★ (realistic) ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Omm Verma" data-src="images/ava12.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Omm Verma</div><div class="rv-cloc">Delhi · 5 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms11.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★☆</div><div class="rv-days-pill">3 हफ्ते</div></div>
+<div class="rv-text">"थोड़ा time laga par <strong>result aaya zaroor.</strong> Timing 20 minute improve hui। Next order bhi karunga।"</div>
+<div class="rv-taglist"><span class="rv-tg">⏱️ 20 मिनट+</span><span class="rv-tg">👍 Good</span></div>
+<div class="rv-helpful-row">👍 44 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 13 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Santosh" data-src="images/ava13.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Santosh</div><div class="rv-cloc">Mumbai · 9 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms12.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">1 महीना</div></div>
+<div class="rv-text">"<strong>पूरी तरह ayurvedic है</strong>, इसलिए लिया। Koi chemical nahi। 6 सेमी badhaa aur confidence wapas aaya।"</div>
+<div class="rv-taglist"><span class="rv-tg">🌿 Ayurvedic</span><span class="rv-tg">✅ 6 सेमी</span></div>
+<div class="rv-helpful-row">👍 93 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 14 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Shivam" data-src="images/ava14.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Shivam</div><div class="rv-cloc">Allahabad · 3 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms13.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">2 हफ्ते</div></div>
+<div class="rv-text">"2 इंच लिंग बड़ा हो गया अच्छा प्रोडक्ट है. <strong>Ab 28 minute easily</strong> — wife shocked hai! 😂"</div>
+<div class="rv-taglist"><span class="rv-tg">⏱️ 28 मिनट</span><span class="rv-tg">🔥 Power</span></div>
+<div class="rv-helpful-row">👍 131 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 15 — FULL WIDTH WhatsApp 2 ====== -->
+<div class="rv-card rv-full rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Pawan" data-src="images/ava15.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Pawan— Gwalior</div><div class="rv-cloc">⏱️ 4 दिन पहले · Verified</div></div>
+<div class="rv-cbadge">✓ Verified</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms14.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy" style="height:130px"/>
+<div class="rv-wa-box">
+<div class="rv-wa-label">📱 WhatsApp Message</div>
+<div class="rv-wa-bubble">"मुझे लगा था कि यह प्रोडक्ट भी काम नहीं करेगा, क्योंकि मैं इससे पहले भी इसी तरह के कई चमत्कारी उपचार आज़मा चुका था। पर फिर यह साफ हो गया कि वास्तव में Horse fire capsule मददगार है! मैं फिर से खूबसूरत सुंदरियों के साथ सेक्स करता हूँ और उन्हें कामोन्माद का आनंद पहुँचाता हूँ! अब मैं फिर से मर्द जैसा महसूस करता हूँ!." <div class="rv-wa-time">✓✓ 11:18 AM</div></div>
+</div>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">17 दिन</div></div>
+<div class="rv-text">"<strong>17 दिन में result</strong> — wife ने खुद notice किया। COD था, कोई risk नहीं। Highly Recommend!"</div>
+<div class="rv-taglist"><span class="rv-tg">✅ Fast Result</span><span class="rv-tg">💰 COD</span><span class="rv-tg">😍 Wife Happy</span></div>
+<div class="rv-helpful-row">👍 289 Helpful <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 16 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Kishor" data-src="images/ava16.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Kishor</div><div class="rv-cloc">Ranchi · 7 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms15.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">1 महीना</div></div>
+<div class="rv-text">"Pehle confidence hi nahi tha. <strong>साइज बड़ा हो गया बीबी अब खुश रहती है</strong> बीबी अब खुश रहतीai। 🙌"</div>
+<div class="rv-taglist"><span class="rv-tg">😊 Confident</span><span class="rv-tg">✅ Satisfied</span></div>
+<div class="rv-helpful-row">👍 77 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 17 ====== -->
+<div class="rv-card rv-deferred">
+<div class="rv-card-header">
+<div class="rv-avatar-circle"><img alt="Tuntun dash" data-src="images/ava17.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname">Tuntun dash</div><div class="rv-cloc">Dehradun · 11 दिन पहले</div></div>
+<div class="rv-cbadge">✓</div>
+</div>
+<img alt="result" class="rv-result-img" data-src="images/coms16.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars">★★★★★</div><div class="rv-days-pill">3 हफ्ते</div></div>
+<div class="rv-text">"Gym jaata hoon, mujhe stamina chahiye tha. <strong>Dono improve hua</strong> 2 इंच मोटा हो गया है अब मजा आता है सेक्स करने में"</div>
+<div class="rv-taglist"><span class="rv-tg">💪 Stamina</span><span class="rv-tg">🏋️ Performance</span></div>
+<div class="rv-helpful-row">👍 55 <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+<!-- ====== CARD 18 — GOLD BEST REVIEW FULL WIDTH ====== -->
+<div class="rv-card rv-full rv-deferred" style="border:2px solid #FFD700">
+<div class="rv-card-header" style="background:linear-gradient(90deg,#7a0000,#cc8800)">
+<div class="rv-avatar-circle"><img alt="Jadhaw ji" data-src="images/ava19.webp" decoding="async" draggable="false" fetchpriority="low" loading="lazy"/></div>
+<div class="rv-name-block"><div class="rv-cname" style="font-size:13px">Harischandr — Bhopal, MP</div><div class="rv-cloc">🏅 Most Helpful · 1 महीना पहले</div></div>
+<div class="rv-cbadge" style="background:#fff;color:#7a0000">★ BEST</div>
+</div>
+<div class="rv-stats-row">
+<div class="rv-stat-block"><div class="rv-stat-big">+9.5cm</div><div class="rv-stat-small">Size Gain</div></div>
+<div class="rv-stat-divider"></div>
+<div class="rv-stat-block"><div class="rv-stat-big">35min</div><div class="rv-stat-small">Timing</div></div>
+<div class="rv-stat-divider"></div>
+<div class="rv-stat-block"><div class="rv-stat-big">21 दिन</div><div class="rv-stat-small">Result</div></div>
+<div class="rv-stat-divider"></div>
+<div class="rv-stat-block"><div class="rv-stat-big">0</div><div class="rv-stat-small">Side Effects</div></div>
+</div>
+<div class="rv-body">
+<div class="rv-stars-row"><div class="rv-stars" style="font-size:17px">★★★★★</div><div class="rv-days-pill">1 महीना पूरा</div></div>
+<div class="rv-text" style="font-size:12px">"मैं पहले 5 products try कर चुका था, सब failure। Kohinoor Advanced Plus last option था। <strong>21वें दिन से असर शुरू हुआ</strong> — 9.5 सेमी growth और 35 मिनट timing। मेरी पत्नी खुद गवाह है। जो भी पढ़ रहे हैं — एक बार ज़रूर try करें। COD है, risk कुछ नहीं।"</div>
+<div class="rv-taglist"><span class="rv-tg">🥇 Best</span><span class="rv-tg">✅ 9.5 सेमी</span><span class="rv-tg">⏱️ 35 मिनट</span><span class="rv-tg">💰 COD</span><span class="rv-tg">🌿 No SE</span></div>
+<div class="rv-helpful-row">👍 834 — इस महीने सबसे Helpful <button class="rv-helpful-btn" onclick="markHelpful(this)">Helpful?</button></div>
+</div>
+</div>
+</div><!-- /rv-grid -->
+<button class="rv-load-more" id="rvLoadMore">🔄 और Reviews देखें (12 बाकी)</button>
+</div><!-- /rv-section -->
+</div>
+</div>
+</div>
+<!-- STICKY BOX -->
+<div class="sticky-offer-box" id="stickyBox">
+<div class="offer-left">
+<div class="offer-price"><span class="hf-price-show-only">💰 कीमत: ₹2250</span><span class="hf-no-price-only">🔥 </span></div>
+<div class="timer">⏳ ऑफर: <span id="countdown">10:00</span></div>
+</div>
+<a class="order-btn" href="#orderForm" id="stickyBtn"><span class="hf-price-show-only">₹2250 में </span>ऑर्डर करें 🛒</a>
+</div>
+<!-- SALE ALERT -->
+<div class="sale-alert" id="saleAlert">
+<img alt="" decoding="async" draggable="false" fetchpriority="low" loading="lazy" src="images/kohinoor-product.webp"/>
+<div class="alert-text" id="saleAlertText"></div>
+</div>
+<script>
+/* NAV CLOCK */
+function updateClock(){var n=new Date();document.getElementById('navClock').textContent=String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0')+':'+String(n.getSeconds()).padStart(2,'0');}
+updateClock();setInterval(updateClock,1000);
+
+/* FORM COUNTDOWN */
+var secs=600;
+function tickCD(){var m=String(Math.floor(secs/60)).padStart(2,'0'),s=String(secs%60).padStart(2,'0');if(document.getElementById('cdM'))document.getElementById('cdM').textContent=m;if(document.getElementById('cdS'))document.getElementById('cdS').textContent=s;if(secs>0)secs--;else secs=582;}
+tickCD();setInterval(tickCD,1000);
+
+/* STICKY COUNTDOWN */
+var ss=600;
+function tickS(){var m=String(Math.floor(ss/60)).padStart(2,'0'),s=String(ss%60).padStart(2,'0');var el=document.getElementById('countdown');if(el)el.textContent=m+':'+s;if(ss>0)ss--;else ss=582;}
+tickS();setInterval(tickS,1000);
+
+/* STOCK */
+var stock=17;
+setInterval(function(){if(stock>8&&Math.random()>.7){stock--;var el=document.getElementById('stockNum');if(el)el.textContent=stock;}},22000);
+
+/* VIDEO SOUND */
+
+function toggleSound(videoId, buttonId) {
+
+var video = document.getElementById(videoId);
+var button = document.getElementById(buttonId);
+
+if (!video || !button) return;
+
+if (video.muted) {
+
+video.muted = false;
+video.volume = 1;
+
+button.textContent = '🔊 म्यूट करें';
+button.classList.add('unmuted');
+
+/* Video playing रहे */
+var playPromise = video.play();
+
+if (playPromise !== undefined) {
+playPromise.catch(function () {});
+}
+
+} else {
+
+video.muted = true;
+
+button.textContent = '🔇 सुनें — आवाज़ चालू करें';
+button.classList.remove('unmuted');
+}
+}
+
+
+function setupAutoMute(videoId, buttonId) {
+
+var video = document.getElementById(videoId);
+var button = document.getElementById(buttonId);
+
+if (!video) return;
+
+if ('IntersectionObserver' in window) {
+
+new IntersectionObserver(function(entries) {
+
+entries.forEach(function(entry) {
+
+if (!entry.isIntersecting) {
+
+video.muted = true;
+
+if (button) {
+button.textContent = '🔇 सुनें — आवाज़ चालू करें';
+button.classList.remove('unmuted');
+}
+}
+
+});
+
+}, {
+threshold: 0.15
+
+}).observe(video);
+}
+}
+
+
+/* HERO VIDEO */
+setupAutoMute('heroVideo', 'heroBtn');
+
+/* PRODUCT VIDEO */
+setupAutoMute('productVideo', 'productVideoBtn');
+
+/* CUSTOMER VIDEO 1 */
+setupAutoMute('customerVideo1', 'customerVideo1Btn');
+
+/* CUSTOMER VIDEO 2 */
+setupAutoMute('customerVideo2', 'customerVideo2Btn');
+
+/* CUSTOMER VIDEO 3 */
+setupAutoMute('customerVideo3', 'customerVideo3Btn');
+
+
+/* ================================
+LOCATION DISPLAY + IP DATA
+================================ */
+
+var leadIP = "";
+var leadCity = "";
+var leadState = "";
+
+function updateLP(city){
+
+var n = Math.floor(Math.random() * 30) + 10;
+var el = document.getElementById('locationProofText');
+
+if(el && city){
+
+el.innerHTML =
+'📍 <strong>' + city +
+'</strong> में आज <strong>' + n +
+'</strong> लोगों ने ऑर्डर किया';
+
+}
+}
+
+
+/* Save location */
+function saveLeadLocation(ip, city, state){
+
+leadIP = ip ? String(ip).trim() : "";
+leadCity = city ? String(city).trim() : "";
+leadState = state ? String(state).trim() : "";
+
+var ipField = document.getElementById('ipField');
+var cityField = document.getElementById('cityField');
+var stateField = document.getElementById('stateField');
+
+if(ipField) ipField.value = leadIP;
+if(cityField) cityField.value = leadCity;
+if(stateField) stateField.value = leadState;
+
+/* User ko location display */
+if(leadCity || leadState){
+
+updateLP(leadCity || leadState);
+
+}
+
+console.log("LOCATION:", {
+ip: leadIP,
+city: leadCity,
+state: leadState
+});
+}
+
+
+/* ---------- IPAPI ---------- */
+
+function getLocationIPAPI(){
+
+return fetch(
+'https://ipapi.co/json/?t=' + Date.now(),
+{
+method: 'GET',
+cache: 'no-store'
+}
+)
+.then(function(r){
+
+if(!r.ok){
+throw new Error("IPAPI failed");
+}
+
+return r.json();
+
+})
+.then(function(d){
+
+if(!d || !d.ip){
+throw new Error("IPAPI no IP");
+}
+
+saveLeadLocation(
+d.ip,
+d.city,
+d.region
+);
+
+return true;
+
+});
+
+}
+
+
+/* ---------- IPWHO ---------- */
+
+function getLocationIPWho(){
+
+return fetch(
+'https://ipwho.is/?t=' + Date.now(),
+{
+method: 'GET',
+cache: 'no-store'
+}
+)
+.then(function(r){
+
+if(!r.ok){
+throw new Error("IPWHO failed");
+}
+
+return r.json();
+
+})
+.then(function(d){
+
+if(!d || d.success === false || !d.ip){
+throw new Error("IPWHO no IP");
+}
+
+saveLeadLocation(
+d.ip,
+d.city,
+d.region
+);
+
+return true;
+
+});
+
+}
+
+
+/* ---------- IPINFO ---------- */
+
+function getLocationIPInfo(){
+
+return fetch(
+'https://ipinfo.io/json?t=' + Date.now(),
+{
+method: 'GET',
+cache: 'no-store'
+}
+)
+.then(function(r){
+
+if(!r.ok){
+throw new Error("IPINFO failed");
+}
+
+return r.json();
+
+})
+.then(function(d){
+
+if(!d || !d.ip){
+throw new Error("IPINFO no IP");
+}
+
+saveLeadLocation(
+d.ip,
+d.city,
+d.region
+);
+
+return true;
+
+});
+
+}
+
+
+/* ================================
+PAGE LOAD LOCATION — deferred so it never competes with first paint
+================================ */
+function hfStartLocationLookup(){
+getLocationIPAPI()
+
+.catch(function(){
+
+console.log("IPAPI failed → IPWHO");
+
+return getLocationIPWho();
+
+})
+
+.catch(function(){
+
+console.log("IPWHO failed → IPINFO");
+
+return getLocationIPInfo();
+
+})
+
+.catch(function(){
+
+/*
+* Location नहीं मिली तो भी
+* lead कभी block नहीं होगी.
+*/
+
+console.log("All location APIs failed");
+
+var el = document.getElementById('locationProofText');
+
+if(el){
+
+el.innerHTML =
+'📍 आज <strong>सैकड़ों</strong> लोगों ने ऑर्डर किया';
+
+}
+
+});
+}
+if('requestIdleCallback' in window){
+  requestIdleCallback(hfStartLocationLookup,{timeout:1500});
+}else{
+  window.addEventListener('load',function(){setTimeout(hfStartLocationLookup,250);},{once:true});
+}
+
+
+/* FORM VALIDATION */
+var ni=document.getElementById('name'),pi=document.getElementById('phone');
+if(ni){ni.addEventListener('paste',function(e){e.preventDefault();});ni.addEventListener('input',function(){var v=this.value.trim(),st=document.getElementById('nameStatus'),tk=document.getElementById('nameTick');if(v.length>=2){this.classList.add('valid');this.classList.remove('invalid');if(st){st.textContent='✓ बढ़िया!';st.className='field-status ok';}if(tk)tk.classList.add('show');var s2=document.getElementById('step2');if(s2)s2.className='ps-step done';var s3=document.getElementById('step3');if(s3)s3.className='ps-step active';var l2=document.getElementById('line2');if(l2)l2.classList.add('done');}else{this.classList.remove('valid','invalid');if(st){st.textContent='';st.className='field-status';}if(tk)tk.classList.remove('show');}});ni.addEventListener('blur',function(){var v=this.value.trim();if(v.length>0&&v.length<2){this.classList.add('invalid');var st=document.getElementById('nameStatus');if(st){st.textContent='नाम छोटा है';st.className='field-status err';}}if(v.length>=2)setTimeout(function(){if(pi)pi.focus();},200);});}
+if(pi){pi.addEventListener('input',function(){this.value=this.value.replace(/\D/g,'').slice(0,13);var r=this.value,l=r.slice(-10),st=document.getElementById('phoneStatus'),tk=document.getElementById('phoneTick');if(r.length>=10&&/^[6-9]\d{9}$/.test(l)&&!/^(\d)\1{9}$/.test(l)){this.classList.add('valid');this.classList.remove('invalid');if(st){st.textContent='✓ सही!';st.className='field-status ok';}if(tk)tk.classList.add('show');var s3=document.getElementById('step3');if(s3)s3.className='ps-step done';var s4=document.getElementById('step4');if(s4)s4.className='ps-step active';var l3=document.getElementById('line3');if(l3)l3.classList.add('done');}else{this.classList.remove('valid','invalid');if(st){st.textContent='';st.className='field-status';}if(tk)tk.classList.remove('show');}});pi.addEventListener('blur',function(){var r=this.value.trim();if(r.length>0&&r.length<10){this.classList.add('invalid');var st=document.getElementById('phoneStatus');if(st){st.textContent='नंबर अधूरा';st.className='field-status err';}}else if(r.length>=10){var l=r.slice(-10);if(!/^[6-9]\d{9}$/.test(l)||/^(\d)\1{9}$/.test(l)){this.classList.add('invalid');var st2=document.getElementById('phoneStatus');if(st2){st2.textContent='गलत नंबर';st2.className='field-status err';}}}});}
+
+
+/* ================================
+FORM SUBMIT — SECURE SERVER PROXY
+CRM secret is kept server-side in crm-proxy.php.
+Success page opens only when at least one storage target saved the lead.
+================================ */
+
+/* ExoClick S2S tracking — preserve the click/source tokens through the form submit. */
+var hfExoQuery = new URLSearchParams(window.location.search);
+function hfExoTrackParam(name, maxLen){
+  var value = (hfExoQuery.get(name) || '').trim();
+  try{
+    if(value){
+      sessionStorage.setItem('hf_' + name, value);
+    }else{
+      value = (sessionStorage.getItem('hf_' + name) || '').trim();
+    }
+  }catch(_e){}
+  return value.slice(0, maxLen || 256);
+}
+var exoClick = hfExoTrackParam('exo_click', 512);
+var exoZoneId = hfExoTrackParam('zone_id', 32);
+var exoSiteId = hfExoTrackParam('site_id', 32);
+
+var fm = document.getElementById('orderForm2');
+
+if(fm){
+fm.addEventListener('submit', function(e){
+e.preventDefault();
+
+var name = ni ? ni.value.trim() : '';
+var pr = pi ? pi.value.trim() : '';
+var btn = document.getElementById('submitButton');
+
+if(name.length < 2 || name.length > 20){
+alert('❌ कृपया सही नाम दर्ज करें');
+return;
+}
+
+if(pr.length < 10 || pr.length > 13){
+alert('❌ कृपया सही नंबर डालें');
+return;
+}
+
+var l = pr.slice(-10);
+
+if(!/^[6-9]\d{9}$/.test(l)){
+alert('❌ सही भारतीय नंबर डालें');
+return;
+}
+
+if(/^(\d)\1{9}$/.test(l)){
+alert('❌ फेक नंबर नहीं');
+return;
+}
+
+if(btn){
+btn.disabled = true;
+btn.innerHTML = "<span class='btn-main'>⏳ ऑर्डर हो रहा है...</span>";
+}
+
+var currentIP = leadIP || "";
+var currentCity = leadCity || "";
+var currentState = leadState || "";
+
+if(!currentIP){
+var ipEl = document.getElementById('ipField');
+if(ipEl && ipEl.value) currentIP = ipEl.value;
+}
+if(!currentCity){
+var cityEl = document.getElementById('cityField');
+if(cityEl && cityEl.value) currentCity = cityEl.value;
+}
+if(!currentState){
+var stateEl = document.getElementById('stateField');
+if(stateEl && stateEl.value) currentState = stateEl.value;
+}
+
+var payload = {
+mode: 'lead',
+name: name,
+phone: l,
+product_name: 'Ayurvedic Medicine',
+ip: currentIP,
+city: currentCity,
+state: currentState,
+exo_click: exoClick,
+zone_id: exoZoneId,
+site_id: exoSiteId
+};
+
+fetch('./crm-proxy.php', {
+method: 'POST',
+headers: {'Content-Type':'application/json'},
+body: JSON.stringify(payload),
+credentials: 'same-origin',
+cache: 'no-store'
+})
+.then(async function(r){
+var data = null;
+try{ data = await r.json(); }catch(_e){}
+if(!r.ok || !data || data.ok !== true){
+var msg = data && data.message ? data.message : 'ऑर्डर सेव नहीं हो पाया';
+throw new Error(msg);
+}
+return data;
+})
+.then(function(data){
+if(data.duplicate){
+window.location.href = 'https://247veda.in/thanks/done.html';
+return;
+}
+window.location.href =
+'https://247veda.in/thanks/order.html' +
+'?name=' + encodeURIComponent(name) +
+'&phone=' + encodeURIComponent(l);
+})
+.catch(function(error){
+console.log('ORDER SUBMIT FAILED:', error);
+if(btn){
+btn.disabled = false;
+btn.innerHTML = "<span class='btn-main'>ऑर्डर कन्फर्म करो — दबाएं</span>";
+}
+alert('❌ ऑर्डर सेव नहीं हो पाया। इंटरनेट चेक करके दोबारा बटन दबाएं।');
+});
+});
+}
+
+
+/* STICKY + SALE ALERT VISIBILITY — form ke samne dono disturbance band */
+var sb=document.getElementById('stickyBox'),fs=document.getElementById('orderForm');
+var saleFormVisible=false;
+
+function setFormViewportState(visible){
+  saleFormVisible=!!visible;
+  if(sb) sb.classList.toggle('hide-sticky',saleFormVisible);
+  if(saleFormVisible){
+    hideSaleAlertNow();
+  }else if(typeof scheduleSale==='function' && !showing){
+    scheduleSale(5000);
+  }
+}
+
+if(fs&&'IntersectionObserver' in window){
+  new IntersectionObserver(function(entries){
+    setFormViewportState(!!entries[0].isIntersecting);
+  },{threshold:0.01}).observe(fs);
+}else if(fs){
+  function chkFV(){
+    var r=fs.getBoundingClientRect();
+    setFormViewportState(r.top<window.innerHeight&&r.bottom>0);
+  }
+  var hfScrollQueued=false;
+  function hfQueueFV(){if(hfScrollQueued)return;hfScrollQueued=true;requestAnimationFrame(function(){chkFV();hfScrollQueued=false;});}
+  window.addEventListener('scroll',hfQueueFV,{passive:true});
+  window.addEventListener('resize',hfQueueFV,{passive:true});
+  chkFV();
+}
+
+/* VIDEO PERFORMANCE — no video bytes until the video is near the viewport */
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  if(!vids.length)return;
+  function loadVideo(v){
+    if(v.dataset&&v.dataset.src&&!v.getAttribute('src')){
+      v.setAttribute('src',v.dataset.src);
+      v.removeAttribute('data-src');
+      try{v.load();}catch(_e){}
+    }
+    [].slice.call(v.querySelectorAll('source[data-src]')).forEach(function(s){
+      s.setAttribute('src',s.dataset.src);s.removeAttribute('data-src');
+      try{v.load();}catch(_e){}
+    });
+  }
+  vids.forEach(function(v){v.preload='none';});
+  if('IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var v=en.target;
+        if(en.isIntersecting){
+          loadVideo(v);
+          if(en.intersectionRatio>0.08){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+        }else if(!v.paused){v.pause();}
+      });
+    },{rootMargin:'300px 0px',threshold:[0,0.08,0.25]});
+    vids.forEach(function(v){vo.observe(v);});
+  }else{
+    vids.forEach(loadVideo);
+  }
+})();
+
+var sBtn=document.getElementById('stickyBtn');
+if(sBtn){sBtn.addEventListener('click',function(e){e.preventDefault();var el=document.getElementById('orderForm');if(el){var y=el.getBoundingClientRect().top+window.scrollY-50;window.scrollTo({top:y,behavior:'smooth'});}});}
+
+/* SALE ALERT — order form visible ho to popup nahi aayega */
+var sN=['Ajay Kumar','Priya Sharma','Ravi Singh','Neha Gupta','Anil Verma','Vikram Yadav','Kavita Mehta','Rohit Reddy','Manish Gupta','Sunita Devi'],sD=['Allahabad','Delhi','Kolkata','Bengaluru','Chennai','Hyderabad','Pune','Jaipur','Ahmedabad','Lucknow','Patna','Bhopal'],showing=false;
+var saleNextTimer=null,saleCloseTimer=null;
+
+function hideSaleAlertNow(){
+  var a=document.getElementById('saleAlert');
+  if(saleCloseTimer){clearTimeout(saleCloseTimer);saleCloseTimer=null;}
+  if(a){a.classList.remove('show');a.style.display='none';}
+  showing=false;
+}
+
+function scheduleSale(delay){
+  if(saleNextTimer){clearTimeout(saleNextTimer);saleNextTimer=null;}
+  saleNextTimer=setTimeout(function(){
+    saleNextTimer=null;
+    if(saleFormVisible){scheduleSale(5000);return;}
+    showSale();
+  },delay);
+}
+
+function showSale(){
+  if(showing||saleFormVisible){scheduleSale(5000);return;}
+  var n=sN[Math.floor(Math.random()*sN.length)],d=sD[Math.floor(Math.random()*sD.length)],m=Math.floor(Math.random()*10)+1,a=document.getElementById('saleAlert'),t=document.getElementById('saleAlertText');
+  if(!a||!t)return;
+  var hfSaleOffer=(window.SHOW_PRICE==='no'?' ऑफर पर ऑर्डर':'₹2250 का ऑर्डर');t.innerHTML='<strong>'+n+'</strong> ने '+d+' से '+hfSaleOffer+' '+m+' मिनट पहले किया';
+  a.style.display='flex';showing=true;
+  setTimeout(function(){if(!saleFormVisible&&a)a.classList.add('show');},50);
+  saleCloseTimer=setTimeout(function(){
+    if(a){a.classList.remove('show');setTimeout(function(){if(a)a.style.display='none';},350);}
+    showing=false;saleCloseTimer=null;
+    scheduleSale(10000);
+  },4000);
+}
+window.addEventListener('load',function(){scheduleSale(5000);});
+
+/* BACK BLOCK */
+history.pushState(null,null,location.href);
+window.onpopstate=function(){window.location.href='https://247veda.in/mnbvcxzasdf3rGikjfroaytrfvkojijrvcrfydupoimybvrdecvfyubijndsvcsrcuniuverdwftvbinxoinmoihosga8iuts89o0sujo0iu46852786289790823790hjodsxhisj67892ew3698hoihhuhd6787864gb4huihnjc78y834n34jin4nji89dc89dc89cbhnu48794894bcvcxsiolsa73wugbsvsa.html';};
+
+/* REVIEW SCRIPTS — 6 initially, next 6 per click; deferred images load only when revealed */
+function markHelpful(btn){btn.textContent='✅ Thanks!';btn.style.color='#16a34a';btn.disabled=true;}
+document.querySelectorAll('.rv-filter').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.rv-filter').forEach(function(x){x.classList.remove('active');});this.classList.add('active');});});
+var lmb=document.getElementById('rvLoadMore');
+function revealNextReviews(){
+  var hidden=[].slice.call(document.querySelectorAll('.rv-grid > .rv-card.rv-deferred')).slice(0,6);
+  hidden.forEach(function(card){
+    card.querySelectorAll('img[data-src]').forEach(function(img){img.src=img.getAttribute('data-src');img.removeAttribute('data-src');});
+    card.classList.remove('rv-deferred');
+  });
+  var remain=document.querySelectorAll('.rv-grid > .rv-card.rv-deferred').length;
+  if(lmb){
+    if(remain>0){lmb.textContent='🔄 और Reviews देखें ('+remain+' बाकी)';}
+    else{lmb.textContent='✅ सभी Reviews देख लिए';lmb.disabled=true;lmb.classList.add('rv-load-done');}
+  }
+}
+if(lmb){lmb.addEventListener('click',function(){revealNextReviews();});}
+</script>
+<!-- ===== FAQ SECTION MERGED INTO MAIN DOCUMENT ===== -->
+<!-- HERO -->
+<div aria-hidden="true" class="hf-section-divider"><span>◆</span></div>
+<div class="premium-box">
+<div class="hero">
+<h1>अक्सर पूछे जाने वाले सवाल</h1>
+<h1>सवाल पर क्लिक करें जवाब देखें</h1>
+<p>Kohinoor Advanced Plus Gold के बारे में सामान्य जानकारी 👇</p>
+</div>
+<!-- FAQ LIST -->
+<div class="faq-wrap" id="faqList">
+<!-- 1 -->
+<div class="faq-item open" data-cat="product" data-q="क्या ये प्रोडक्ट सुरक्षित है आयुर्वेदिक">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">1</div>
+<div class="faq-q">क्या Kohinoor Advanced Plus Gold सुरक्षित है?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">उत्पाद की पूरी सामग्री और सावधानियाँ पैक के लेबल पर देखें। किसी दवा या सप्लीमेंट से एलर्जी, कोई स्वास्थ्य समस्या, या नियमित दवाइयाँ चल रही हों तो इस्तेमाल से पहले डॉक्टर/फार्मासिस्ट से सलाह लें।</div>
+</div>
+<!-- 2 -->
+<div class="faq-item" data-cat="result" data-q="असर कितने दिन में दिखता है रिजल्ट">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">2</div>
+<div class="faq-q">इसका असर कितने दिनों में दिखता है?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">इस उत्पाद के असर की अवधि या परिणाम की पुष्टि उपलब्ध पैक जानकारी से नहीं होती। किसी निश्चित परिणाम या समय की गारंटी नहीं दी जा सकती।</div>
+</div>
+<!-- 3 -->
+<div class="faq-item" data-cat="product" data-q="साइड इफेक्ट है कोई नुकसान">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">3</div>
+<div class="faq-q">क्या इसके कोई साइड इफेक्ट हैं?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">साइड इफेक्ट न होने की गारंटी नहीं दी जा सकती। कोई असामान्य लक्षण हो तो इस्तेमाल रोकें और स्वास्थ्य विशेषज्ञ से सलाह लें।</div>
+</div>
+<!-- 4 -->
+<div class="faq-item" data-cat="usage" data-q="कैसे इस्तेमाल करना है खाने का तरीका">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">4</div>
+<div class="faq-q">Kohinoor Advanced Plus Gold कैसे इस्तेमाल करें?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">बोतल/पैक पर दिए गए निर्माता के निर्देशों का ही पालन करें। यहाँ से खुराक या सेवन की अवधि अनुमान से तय न करें।</div>
+</div>
+<!-- 5 -->
+<div class="faq-item" data-cat="delivery" data-q="गोपनीय डिलीवरी प्राइवेट पैकिंग किसी को पता नहीं चलेगा">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">5</div>
+<div class="faq-q">क्या डिलीवरी गोपनीय (Private) होती है?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">पैकेजिंग और डिलीवरी की गोपनीयता की जानकारी ऑर्डर कन्फर्म करने से पहले विक्रेता से पूछें।</div>
+</div>
+<!-- 7 -->
+<div class="faq-item" data-cat="delivery" data-q="डिलीवरी कितने दिन में आएगी कब मिलेगा">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">7</div>
+<div class="faq-q">डिलीवरी कितने दिनों में होगी?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">डिलीवरी का अनुमान आपके पिन कोड और कूरियर सेवा पर निर्भर करेगा। ऑर्डर कन्फर्मेशन में दी गई जानकारी देखें।</div>
+</div>
+<!-- 8 -->
+<div class="faq-item" data-cat="product" data-q="oil तेल कैप्सूल capsule क्या मिलता है">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">8</div>
+<div class="faq-q">Package में क्या-क्या मिलता है?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">दिए गए उत्पाद पैक में NutraShop Kohinoor Advanced Plus Gold की 1 बोतल है, जिसमें 30 Capsules हैं।</div>
+</div>
+<!-- 11 -->
+<div class="faq-item" data-cat="usage" data-q="खाना खाने से पहले बाद कब लें timing">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">11</div>
+<div class="faq-q">Capsule खाने से पहले लें या बाद में?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">सेवन का समय और तरीका पैक पर दिए निर्देशों के अनुसार रखें।</div>
+</div>
+<!-- 12 -->
+<div class="faq-item" data-cat="payment" data-q="रिफंड वापसी पैसे नहीं मिला काम नहीं किया">
+<button class="faq-btn" onclick="toggleFaq(this)">
+<div class="faq-num">12</div>
+<div class="faq-q">अगर product काम न करे तो क्या होगा?</div>
+<div class="faq-arrow">▼</div>
+</button>
+<div class="faq-ans">रिटर्न, रिफंड और वारंटी की शर्तें विक्रेता की आधिकारिक नीति के अनुसार होंगी। ऑर्डर से पहले शर्तें जाँचें।</div>
+</div>
+<!-- NO RESULT MESSAGE -->
+<div class="no-result" id="noResult">
+<div class="nr-icon">🔍</div>
+<div>कोई सवाल नहीं मिला।</div>
+<div style="margin-top:4px;font-size:12px">अलग शब्दों में खोजें।</div>
+</div>
+</div>
+</div><!-- /FAQ premium-box -->
+<!-- FOOTER -->
+<div class="foot">
+<p>© 2026 NutraShop. All rights reserved.</p>
+<p style="margin-top:4px">यह एक आयुर्वेदिक हेल्थ सप्लीमेंट है।</p>
+</div>
+<script>
+/* ── FAQ TOGGLE ── */
+function toggleFaq(btn){
+var item = btn.closest('.faq-item');
+var isOpen = item.classList.contains('open');
+// Close all
+document.querySelectorAll('.faq-item.open').forEach(function(i){ i.classList.remove('open'); });
+// Open clicked (if was closed)
+if(!isOpen) item.classList.add('open');
+}
+
+
+/* ── OPEN FIRST ON LOAD ── */
+var first = document.querySelector('.faq-item');
+if(first) first.classList.add('open');
+</script>
+<!-- ===== PREMIUM ATTRACTIVE POLISH V3 ===== -->
+<!-- ===== END PREMIUM ATTRACTIVE POLISH V3 ===== -->
+<!-- ===== HIGHLIGHT + SECTION SEPARATION V4 (VISUAL ONLY) ===== -->
+<!-- ===== END HIGHLIGHT + SECTION SEPARATION V4 ===== -->
+<!-- ===== VISIBLE LUXURY PREMIUM FINAL — LAST CASCADE LAYER ===== -->
+<!-- ===== END VISIBLE LUXURY PREMIUM FINAL ===== -->
+<!-- ===== PREMIUM FINISHING V7 — VISUAL ONLY ===== -->
+<!-- ===== END PREMIUM FINISHING V7 ===== -->
+<!-- ===== SAFE ANTI-COPY / CASUAL SAVE DETERRENCE ===== -->
+<script id="hfAntiCopyProtection">
+(function(){
+  'use strict';
+
+  function isEditableTarget(target){
+    if(!target || !target.closest) return false;
+    return !!target.closest('input,textarea,select,[contenteditable="true"]');
+  }
+
+  /* Disable right-click / long-press context menu. */
+  document.addEventListener('contextmenu',function(e){
+    e.preventDefault();
+  },{capture:true});
+
+  /* Stop dragging media out of the page. */
+  document.addEventListener('dragstart',function(e){
+    var t=e.target;
+    if(t && (t.tagName==='IMG' || t.tagName==='VIDEO' || t.tagName==='CANVAS' || t.tagName==='SVG')){
+      e.preventDefault();
+    }
+  },{capture:true});
+
+  /* Block copying page content, but do not interfere with typing/editing form controls. */
+  document.addEventListener('copy',function(e){
+    if(!isEditableTarget(e.target)) e.preventDefault();
+  },{capture:true});
+
+  document.addEventListener('cut',function(e){
+    if(!isEditableTarget(e.target)) e.preventDefault();
+  },{capture:true});
+
+  /* Common casual save/source/inspect/print shortcuts. */
+  document.addEventListener('keydown',function(e){
+    var key=(e.key||'').toLowerCase();
+    var ctrlOrMeta=e.ctrlKey||e.metaKey;
+    var devCombo=(e.ctrlKey&&e.shiftKey&&['i','j','c'].indexOf(key)!==-1) ||
+                 (e.metaKey&&e.altKey&&['i','j','c'].indexOf(key)!==-1);
+    var blocked=
+      e.key==='F12' ||
+      devCombo ||
+      (ctrlOrMeta && ['s','u','p'].indexOf(key)!==-1);
+    if(blocked){
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  },{capture:true});
+
+  /* Explicitly mark media non-draggable without changing any existing handlers. */
+  function lockMedia(){
+    document.querySelectorAll('img,video').forEach(function(el){
+      el.setAttribute('draggable','false');
+    });
+  }
+  if(document.readyState==='loading'){
+    document.addEventListener('DOMContentLoaded',lockMedia,{once:true});
+  }else{
+    lockMedia();
+  }
+})();
+</script>
+<!-- ===== END SAFE ANTI-COPY ===== -->
+<div class="kohinoor-note">नोट: पैक पर दिए गए लाभ निर्माता के लेबल दावे हैं; उनकी स्वतंत्र पुष्टि यहाँ नहीं की गई है। यह जानकारी चिकित्सा सलाह या इलाज का विकल्प नहीं है। इस्तेमाल से पहले लेबल पढ़ें।</div></body></html>
